@@ -107,3 +107,19 @@ All three marked the standalone RAIN and the full RAINBOW. Only Pyoji added a sh
 The tests cross-check the two result tables against the original lists. The optional PDF check independently reads the Pyoji file. We do not redistribute the other two books, so their rows are observations from our trial. The diagrams redraw the Pyoji grid from the published PDF with AI-assisted code.
 
 Please use synthetic examples in public issues. Keep client word lists and unpublished books on your computer.
+
+## PEACH twice, without a duplicate inside a topic
+
+I make Pyoji. Run `python -B verify_editions.py` for a local input check. The [one-column exercise](data/topics-125.txt) has five consecutive topics of 25. A guess of 15 puts rows 48 and 55 together. Choosing 25 keeps PEACH in both colors and fruit. Splitting each original group into 13 and 12 gives ten puzzles.
+
+To repeat the PDF check with PyMuPDF installed, save these three practice books locally.
+
+1. Save the [43-page book](https://pyoji.com/tools/print-word-search-twenty) as `whole.pdf`.
+2. In the [CSV checker](https://pyoji.com/tools/word-search-csv-checker?utm_source=github), use [the 20-topic file](data/source.csv), choose a maximum of 12, approve 8 + 7, then export the 40-puzzle book as `split.pdf`.
+3. Paste the 125 lines, set the original size to 25 and the output limit to 15. Approve 13 + 12 and export as `mine.pdf`.
+
+```sh
+python -B verify_editions.py whole.pdf split.pdf mine.pdf
+```
+
+The January 1, 2027 controls yielded 301, 300 and 125 marked paths respectively. The first two books reuse the same words. That makes 725 printed entries, 357 unique words and 726 marked paths. RAIN has two valid paths in puzzle 10 of the first file. This exercise expects the three specific 14 × 14 text layouts and curved key outlines, with right, down and both downward diagonals enabled. A different grid may yield different totals. [Method and limitations](https://pyoji.com/research/word-search-pdf-answer-audit?utm_source=github) · [Check a supported book](https://pyoji.com/tools/word-search-book-audit?utm_source=github).

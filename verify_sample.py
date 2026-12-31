@@ -9,6 +9,7 @@ from pathlib import Path
 
 from check import FOUR, EIGHT, HERE, describe, inspect, parse_list, paths
 
+NEW_SHA256 = "ec47af991ed96d47823f2709195dbb3b90077251a3a0f16aece8f0a6b6bd39f6"
 PDF_SHA256 = "64c0603cc60833068d250eaeb0dbefae06f13ecedf3e0fafac351a09d638b294"
 
 
@@ -80,7 +81,7 @@ def main():
         parser.error("install PyMuPDF for this optional check")
     try:
         data = args.pdf.read_bytes()
-        require(hashlib.sha256(data).hexdigest() == PDF_SHA256,
+        require(hashlib.sha256(data).hexdigest() in (PDF_SHA256, NEW_SHA256),
                 "different file version; this check only supports the documented sample")
         with (HERE / "data/source.csv").open(encoding="utf-8-sig", newline="") as f:
             source = list(csv.reader(f))[1:]
