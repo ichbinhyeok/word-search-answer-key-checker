@@ -4,11 +4,23 @@ Does the word list match the grid? Can two solutions both be right? Trace every 
 
 **[Try the puzzle](examples/sky.txt) · [See the solution](sky-key.png) · [Get the 20-topic CSV](data/source.csv) · [Open the sample PDF at puzzle 10](https://pyoji.com/tools/print-word-search-twenty#page=13)**
 
+## Make a word search book from a CSV
+
+**[Download Word Search Studio for free (ZIP, 152 KB)](https://github.com/ichbinhyeok/word-search-answer-key-checker/releases/download/studio-v1.0.0/Pyoji-Word-Search-Studio-v1.zip)** · [What's in the kit](https://github.com/ichbinhyeok/word-search-answer-key-checker/releases/tag/studio-v1.0.0)
+
+Extract the ZIP and open **Word-Search-Studio.html** in a desktop browser. It runs offline with JavaScript enabled. You can make a book without Python, Excel or an account.
+
+1. Choose **Load sample**. Select RAIN in Sky. The two paths start at R1C13 and R13C11. Check cell C11 in **Answer-Paths.csv** against pages 13 and 33 of the included book.
+2. Edit a copy of **Topics.csv**. Keep the header, put a topic in A and 15 words in B through P. Use 3–12 English letters per word. A gap or a repeated word in a row stops export and identifies the cell.
+3. Choose **Open CSV** and enter your title. Download the US Letter PDF and the answer paths for the same layout. The book includes a contents section, puzzles and full-page keys. The sample has 20 topics, 300 entries and 301 valid paths in 43 pages.
+
+The offline edition handles up to 100 rows and uses 14 × 14 grids with four directions. For [lists of different lengths](https://pyoji.com/tools/word-search-csv-checker?utm_source=github&utm_medium=referral&utm_campaign=word_search_kit&utm_content=readme), the online checker accepts 3–15 words per row. Use your own lists for publication. Check your printer's requirements separately.
+
 ![Find RAIN twice in the 14 by 14 grid from puzzle 10. Read right, down or diagonally down.](sky.png)
 
-## Start with a real puzzle
+## Check an existing puzzle with Python
 
-Download the [ZIP](https://github.com/ichbinhyeok/word-search-answer-key-checker/archive/refs/heads/main.zip), unzip it and run the following commands in that directory. Python 3.10 or later is enough. The text checker has no package dependencies, account or network calls.
+Download the [Python checker source](https://github.com/ichbinhyeok/word-search-answer-key-checker/archive/refs/heads/main.zip), unzip it and run the following commands in that directory. Python 3.10 or later is enough. The text checker has no package dependencies, account or network calls.
 
 ```sh
 python check.py
