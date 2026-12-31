@@ -1,0 +1,917 @@
+﻿Tool,Topic,Master CSV cell,Word,Puzzle,Puzzle page,Key page,Grid width,Path in reading order (8 directions),Separate mark with these endpoints
+Pyoji,Fruit stall,B2,APPLE,1,4,24,14,R4C3 to R8C7,yes
+Pyoji,Fruit stall,C2,PEAR,1,4,24,14,R1C13 to R4C13,yes
+Pyoji,Fruit stall,D2,PLUM,1,4,24,14,R9C1 to R12C1,yes
+Pyoji,Fruit stall,E2,MELON,1,4,24,14,R5C5 to R9C9,yes
+Pyoji,Fruit stall,F2,MANGO,1,4,24,14,R11C7 to R11C11,yes
+Pyoji,Fruit stall,G2,PEACH,1,4,24,14,R4C1 to R8C1,yes
+Pyoji,Fruit stall,H2,BERRY,1,4,24,14,R3C5 to R7C9,yes
+Pyoji,Fruit stall,I2,BANANA,1,4,24,14,R2C9 to R7C14,yes
+Pyoji,Fruit stall,J2,LIME,1,4,24,14,R2C2 to R2C5,yes
+Pyoji,Fruit stall,K2,LEMON,1,4,24,14,R13C1 to R13C5,yes
+Pyoji,Fruit stall,L2,ORANGE,1,4,24,14,R10C4 to R10C9,yes
+Pyoji,Fruit stall,M2,CHERRY,1,4,24,14,R7C5 to R12C5,yes
+Pyoji,Fruit stall,N2,GRAPE,1,4,24,14,R9C4 to R13C8,yes
+Pyoji,Fruit stall,O2,FIG,1,4,24,14,R11C14 to R13C12,yes
+Pyoji,Fruit stall,P2,APRICOT,1,4,24,14,R2C7 to R8C13,yes
+Pyoji,Bakery,B3,BREAD,2,5,25,14,R12C5 to R12C9,yes
+Pyoji,Bakery,C3,LOAF,2,5,25,14,R13C1 to R13C4,yes
+Pyoji,Bakery,D3,YEAST,2,5,25,14,R3C6 to R7C10,yes
+Pyoji,Bakery,E3,FLOUR,2,5,25,14,R14C3 to R14C7,yes
+Pyoji,Bakery,F3,ROLL,2,5,25,14,R10C11 to R13C14,yes
+Pyoji,Bakery,G3,MUFFIN,2,5,25,14,R2C9 to R7C14,yes
+Pyoji,Bakery,H3,DOUGH,2,5,25,14,R5C1 to R9C5,yes
+Pyoji,Bakery,I3,CAKE,2,5,25,14,R5C11 to R8C14,yes
+Pyoji,Bakery,J3,COOKIE,2,5,25,14,R10C4 to R10C9,yes
+Pyoji,Bakery,K3,PIE,2,5,25,14,R12C2 to R12C4,yes
+Pyoji,Bakery,L3,TART,2,5,25,14,R11C8 to R11C11,yes
+Pyoji,Bakery,M3,CRUST,2,5,25,14,R7C7 to R11C11,yes
+Pyoji,Bakery,N3,OVEN,2,5,25,14,R4C4 to R7C4,yes
+Pyoji,Bakery,O3,BUN,2,5,25,14,R3C12 to R5C14,yes
+Pyoji,Bakery,P3,BISCUIT,2,5,25,14,R2C7 to R8C13,yes
+Pyoji,Vegetable patch,B4,KALE,3,6,26,14,R6C12 to R9C9,yes
+Pyoji,Vegetable patch,C4,ONION,3,6,26,14,R14C4 to R14C8,yes
+Pyoji,Vegetable patch,D4,BEET,3,6,26,14,R3C5 to R6C8,yes
+Pyoji,Vegetable patch,E4,CARROT,3,6,26,14,R2C9 to R7C14,yes
+Pyoji,Vegetable patch,F4,BEAN,3,6,26,14,R2C1 to R5C1,yes
+Pyoji,Vegetable patch,G4,RADISH,3,6,26,14,R10C4 to R10C9,yes
+Pyoji,Vegetable patch,H4,CORN,3,6,26,14,R5C3 to R5C6,yes
+Pyoji,Vegetable patch,I4,PEAS,3,6,26,14,R1C13 to R4C10,yes
+Pyoji,Vegetable patch,J4,SQUASH,3,6,26,14,R7C5 to R12C5,yes
+Pyoji,Vegetable patch,K4,CELERY,3,6,26,14,R2C9 to R2C14,yes
+Pyoji,Vegetable patch,L4,TOMATO,3,6,26,14,R8C12 to R13C7,yes
+Pyoji,Vegetable patch,M4,PEPPER,3,6,26,14,R3C6 to R8C11,yes
+Pyoji,Vegetable patch,N4,POTATO,3,6,26,14,R4C8 to R9C13,yes
+Pyoji,Vegetable patch,O4,LEEK,3,6,26,14,R1C4 to R1C7,yes
+Pyoji,Vegetable patch,P4,CABBAGE,3,6,26,14,R2C7 to R8C13,yes
+Pyoji,Flower shop,B5,ROSE,4,7,27,14,R13C1 to R13C4,yes
+Pyoji,Flower shop,C5,TULIP,4,7,27,14,R10C4 to R10C8,yes
+Pyoji,Flower shop,D5,LILY,4,7,27,14,R11C6 to R14C9,yes
+Pyoji,Flower shop,E5,VIOLET,4,7,27,14,R2C8 to R7C13,yes
+Pyoji,Flower shop,F5,DAISY,4,7,27,14,R12C5 to R12C9,yes
+Pyoji,Flower shop,G5,POPPY,4,7,27,14,R3C6 to R7C10,yes
+Pyoji,Flower shop,H5,IRIS,4,7,27,14,R3C7 to R6C4,yes
+Pyoji,Flower shop,I5,PANSY,4,7,27,14,R5C8 to R9C4,yes
+Pyoji,Flower shop,J5,ORCHID,4,7,27,14,R2C9 to R7C14,yes
+Pyoji,Flower shop,K5,ASTER,4,7,27,14,R11C7 to R11C11,yes
+Pyoji,Flower shop,L5,PEONY,4,7,27,14,R5C3 to R9C3,yes
+Pyoji,Flower shop,M5,FERN,4,7,27,14,R2C4 to R5C4,yes
+Pyoji,Flower shop,N5,STEM,4,7,27,14,R9C6 to R9C9,yes
+Pyoji,Flower shop,O5,LEAF,4,7,27,14,R2C5 to R5C2,yes
+Pyoji,Flower shop,P5,PETAL,4,7,27,14,R2C1 to R6C1,yes
+Pyoji,Beach,B6,SHELL,5,8,28,14,R6C5 to R10C5,yes
+Pyoji,Beach,C6,SHORE,5,8,28,14,R1C12 to R5C8,yes
+Pyoji,Beach,D6,SAND,5,8,28,14,R5C1 to R8C4,yes
+Pyoji,Beach,E6,WAVE,5,8,28,14,R9C13 to R12C13,yes
+Pyoji,Beach,F6,TIDE,5,8,28,14,R9C9 to R12C12,yes
+Pyoji,Beach,G6,TOWEL,5,8,28,14,R9C6 to R13C10,yes
+Pyoji,Beach,H6,DUNE,5,8,28,14,R11C2 to R14C2,yes
+Pyoji,Beach,I6,COAST,5,8,28,14,R5C10 to R9C6,yes
+Pyoji,Beach,J6,CRAB,5,8,28,14,R1C5 to R1C8,yes
+Pyoji,Beach,K6,REEF,5,8,28,14,R4C9 to R7C6,yes
+Pyoji,Beach,L6,SURF,5,8,28,14,R8C1 to R11C1,yes
+Pyoji,Beach,M6,FOAM,5,8,28,14,R3C7 to R6C4,yes
+Pyoji,Beach,N6,SUN,5,8,28,14,R5C1 to R5C3,yes
+Pyoji,Beach,O6,SHADE,5,8,28,14,R8C1 to R8C5,yes
+Pyoji,Beach,P6,BUCKET,5,8,28,14,R4C1 to R9C6,yes
+Pyoji,Harbor,B7,BOAT,6,9,29,14,R8C2 to R8C5,yes
+Pyoji,Harbor,C7,SHIP,6,9,29,14,R1C9 to R4C6,yes
+Pyoji,Harbor,D7,FERRY,6,9,29,14,R10C7 to R14C7,yes
+Pyoji,Harbor,E7,MAST,6,9,29,14,R5C8 to R8C5,yes
+Pyoji,Harbor,F7,SAIL,6,9,29,14,R5C11 to R8C11,yes
+Pyoji,Harbor,G7,ROPE,6,9,29,14,R4C7 to R4C10,yes
+Pyoji,Harbor,H7,ANCHOR,6,9,29,14,R7C14 to R12C9,yes
+Pyoji,Harbor,I7,PIER,6,9,29,14,R10C4 to R13C7,yes
+Pyoji,Harbor,J7,PORT,6,9,29,14,R7C13 to R10C10,yes
+Pyoji,Harbor,K7,DECK,6,9,29,14,R1C11 to R4C11,yes
+Pyoji,Harbor,L7,BUOY,6,9,29,14,R13C1 to R13C4,yes
+Pyoji,Harbor,M7,CARGO,6,9,29,14,R1C2 to R5C6,yes
+Pyoji,Harbor,N7,DOCK,6,9,29,14,R3C9 to R3C12,yes
+Pyoji,Harbor,O7,FLAG,6,9,29,14,R6C9 to R9C9,yes
+Pyoji,Harbor,P7,CAPTAIN,6,9,29,14,R2C7 to R8C13,yes
+Pyoji,Forest,B8,MAPLE,7,10,30,14,R3C10 to R7C14,yes
+Pyoji,Forest,C8,OAK,7,10,30,14,R10C6 to R12C4,yes
+Pyoji,Forest,D8,PINE,7,10,30,14,R11C8 to R11C11,yes
+Pyoji,Forest,E8,BIRCH,7,10,30,14,R1C11 to R5C7,yes
+Pyoji,Forest,F8,FIR,7,10,30,14,R9C7 to R9C9,yes
+Pyoji,Forest,G8,CEDAR,7,10,30,14,R3C1 to R3C5,yes
+Pyoji,Forest,H8,BARK,7,10,30,14,R10C4 to R13C7,yes
+Pyoji,Forest,I8,TWIG,7,10,30,14,R6C9 to R9C12,yes
+Pyoji,Forest,J8,BRANCH,7,10,30,14,R2C8 to R7C13,yes
+Pyoji,Forest,K8,ACORN,7,10,30,14,R3C4 to R7C8,yes
+Pyoji,Forest,L8,CONE,7,10,30,14,R4C6 to R7C6,yes
+Pyoji,Forest,M8,ROOT,7,10,30,14,R1C1 to R1C4,yes
+Pyoji,Forest,N8,MOSS,7,10,30,14,R11C6 to R14C9,yes
+Pyoji,Forest,O8,SHADE,7,10,30,14,R4C1 to R8C5,yes
+Pyoji,Forest,P8,PATH,7,10,30,14,R2C4 to R5C4,yes
+Pyoji,Farm,B9,COW,8,11,31,14,R2C11 to R2C13,yes
+Pyoji,Farm,C9,SHEEP,8,11,31,14,R10C13 to R14C13,yes
+Pyoji,Farm,D9,GOAT,8,11,31,14,R7C13 to R10C10,yes
+Pyoji,Farm,E9,HORSE,8,11,31,14,R6C13 to R10C9,yes
+Pyoji,Farm,F9,HEN,8,11,31,14,R9C12 to R11C10,yes
+Pyoji,Farm,G9,CHICK,8,11,31,14,R5C8 to R9C4,yes
+Pyoji,Farm,H9,DUCK,8,11,31,14,R11C6 to R14C9,yes
+Pyoji,Farm,I9,RABBIT,8,11,31,14,R3C8 to R3C13,yes
+Pyoji,Farm,J9,BARN,8,11,31,14,R5C11 to R8C8,yes
+Pyoji,Farm,K9,FIELD,8,11,31,14,R1C9 to R5C5,yes
+Pyoji,Farm,L9,HAY,8,11,31,14,R11C13 to R13C11,yes
+Pyoji,Farm,M9,WHEAT,8,11,31,14,R4C5 to R8C1,yes
+Pyoji,Farm,N9,FENCE,8,11,31,14,R5C3 to R9C3,yes
+Pyoji,Farm,O9,LAMB,8,11,31,14,R10C4 to R13C7,yes
+Pyoji,Farm,P9,TRACTOR,8,11,31,14,R2C7 to R8C13,yes
+Pyoji,Bird hide,B10,OWL,9,12,32,14,R8C5 to R10C3,yes
+Pyoji,Bird hide,C10,ROBIN,9,12,32,14,R10C14 to R14C10,yes
+Pyoji,Bird hide,D10,EAGLE,9,12,32,14,R10C13 to R14C9,yes
+Pyoji,Bird hide,E10,FINCH,9,12,32,14,R5C7 to R9C7,yes
+Pyoji,Bird hide,F10,WREN,9,12,32,14,R2C12 to R5C9,yes
+Pyoji,Bird hide,G10,JAY,9,12,32,14,R3C14 to R5C14,yes
+Pyoji,Bird hide,H10,STORK,9,12,32,14,R4C7 to R8C3,yes
+Pyoji,Bird hide,I10,GOOSE,9,12,32,14,R8C12 to R12C8,yes
+Pyoji,Bird hide,J10,HERON,9,12,32,14,R4C9 to R4C13,yes
+Pyoji,Bird hide,K10,CROW,9,12,32,14,R7C11 to R10C11,yes
+Pyoji,Bird hide,L10,SWAN,9,12,32,14,R11C2 to R14C2,yes
+Pyoji,Bird hide,M10,HAWK,9,12,32,14,R1C5 to R1C8,yes
+Pyoji,Bird hide,N10,PARROT,9,12,32,14,R4C1 to R9C6,yes
+Pyoji,Bird hide,O10,CRANE,9,12,32,14,R3C2 to R7C2,yes
+Pyoji,Bird hide,P10,PIGEON,9,12,32,14,R9C5 to R14C10,yes
+Pyoji,Sky,B11,CLOUD,10,13,33,14,R5C13 to R9C9,yes
+Pyoji,Sky,C11,RAIN,10,13,33,14,R1C13 to R4C10,yes
+Pyoji,Sky,C11,RAIN,10,13,33,14,R13C11 to R13C14,yes
+Pyoji,Sky,D11,SNOW,10,13,33,14,R4C5 to R7C8,yes
+Pyoji,Sky,E11,HAIL,10,13,33,14,R8C4 to R11C7,yes
+Pyoji,Sky,F11,STORM,10,13,33,14,R7C12 to R11C12,yes
+Pyoji,Sky,G11,THUNDER,10,13,33,14,R8C3 to R8C9,yes
+Pyoji,Sky,H11,LIGHTNING,10,13,33,14,R3C1 to R11C9,yes
+Pyoji,Sky,I11,WIND,10,13,33,14,R2C14 to R5C14,yes
+Pyoji,Sky,J11,MIST,10,13,33,14,R11C1 to R11C4,yes
+Pyoji,Sky,K11,RAINBOW,10,13,33,14,R1C13 to R7C7,yes
+Pyoji,Sky,L11,BREEZE,10,13,33,14,R2C5 to R7C10,yes
+Pyoji,Sky,M11,SLEET,10,13,33,14,R1C8 to R5C12,yes
+Pyoji,Sky,N11,FROST,10,13,33,14,R12C3 to R12C7,yes
+Pyoji,Sky,O11,FOG,10,13,33,14,R5C1 to R5C3,yes
+Pyoji,Sky,P11,SUN,10,13,33,14,R12C9 to R14C11,yes
+Pyoji,Night,B12,MOON,11,14,34,14,R1C1 to R1C4,yes
+Pyoji,Night,C12,STAR,11,14,34,14,R11C6 to R14C9,yes
+Pyoji,Night,D12,COMET,11,14,34,14,R3C4 to R7C8,yes
+Pyoji,Night,E12,PLANET,11,14,34,14,R2C9 to R7C14,yes
+Pyoji,Night,F12,SKY,11,14,34,14,R12C6 to R14C4,yes
+Pyoji,Night,G12,SPACE,11,14,34,14,R5C9 to R9C13,yes
+Pyoji,Night,H12,ORBIT,11,14,34,14,R5C3 to R9C3,yes
+Pyoji,Night,I12,GALAXY,11,14,34,14,R10C4 to R10C9,yes
+Pyoji,Night,J12,DUST,11,14,34,14,R10C10 to R13C7,yes
+Pyoji,Night,K12,METEOR,11,14,34,14,R5C14 to R10C14,yes
+Pyoji,Night,L12,ROCKET,11,14,34,14,R13C2 to R13C7,yes
+Pyoji,Night,M12,TELESCOPE,11,14,34,14,R2C5 to R10C13,yes
+Pyoji,Night,N12,EARTH,11,14,34,14,R7C5 to R7C9,yes
+Pyoji,Night,O12,MARS,11,14,34,14,R9C1 to R12C1,yes
+Pyoji,Night,P12,VENUS,11,14,34,14,R2C1 to R6C1,yes
+Pyoji,Library,B13,BOOK,12,15,35,14,R3C9 to R6C6,yes
+Pyoji,Library,C13,PAGE,12,15,35,14,R5C10 to R8C10,yes
+Pyoji,Library,D13,COVER,12,15,35,14,R4C12 to R8C12,yes
+Pyoji,Library,E13,STORY,12,15,35,14,R12C5 to R12C9,yes
+Pyoji,Library,F13,SHELF,12,15,35,14,R1C9 to R5C5,yes
+Pyoji,Library,G13,READER,12,15,35,14,R6C13 to R11C8,yes
+Pyoji,Library,H13,AUTHOR,12,15,35,14,R13C4 to R13C9,yes
+Pyoji,Library,I13,TITLE,12,15,35,14,R4C3 to R4C7,yes
+Pyoji,Library,J13,POEM,12,15,35,14,R1C13 to R4C13,yes
+Pyoji,Library,K13,PAPER,12,15,35,14,R5C1 to R9C5,yes
+Pyoji,Library,L13,NOVEL,12,15,35,14,R7C6 to R11C6,yes
+Pyoji,Library,M13,ATLAS,12,15,35,14,R8C11 to R12C11,yes
+Pyoji,Library,N13,CHAPTER,12,15,35,14,R2C7 to R8C13,yes
+Pyoji,Library,O13,INDEX,12,15,35,14,R7C5 to R7C9,yes
+Pyoji,Library,P13,MAP,12,15,35,14,R11C3 to R13C1,yes
+Pyoji,School,B14,DESK,13,16,36,14,R1C13 to R4C10,yes
+Pyoji,School,C14,CHAIR,13,16,36,14,R3C6 to R7C10,yes
+Pyoji,School,D14,CHALK,13,16,36,14,R8C6 to R12C2,yes
+Pyoji,School,E14,GLUE,13,16,36,14,R9C1 to R12C1,yes
+Pyoji,School,F14,PENCIL,13,16,36,14,R6C13 to R11C8,yes
+Pyoji,School,G14,ERASER,13,16,36,14,R13C4 to R13C9,yes
+Pyoji,School,H14,RULER,13,16,36,14,R3C13 to R7C9,yes
+Pyoji,School,I14,CLASS,13,16,36,14,R7C7 to R11C11,yes
+Pyoji,School,J14,TEACHER,13,16,36,14,R2C7 to R8C13,yes
+Pyoji,School,K14,LESSON,13,16,36,14,R12C4 to R12C9,yes
+Pyoji,School,L14,LUNCH,13,16,36,14,R2C1 to R6C1,yes
+Pyoji,School,M14,BAG,13,16,36,14,R3C12 to R5C14,yes
+Pyoji,School,N14,BELL,13,16,36,14,R6C8 to R9C8,yes
+Pyoji,School,O14,BOARD,13,16,36,14,R5C3 to R5C7,yes
+Pyoji,School,P14,CLOCK,13,16,36,14,R3C6 to R7C2,yes
+Pyoji,Music,B15,DRUM,14,17,37,14,R4C3 to R4C6,yes
+Pyoji,Music,C15,PIANO,14,17,37,14,R4C13 to R8C13,yes
+Pyoji,Music,D15,FLUTE,14,17,37,14,R13C2 to R13C6,yes
+Pyoji,Music,E15,HORN,14,17,37,14,R5C7 to R8C4,yes
+Pyoji,Music,F15,VIOLIN,14,17,37,14,R2C8 to R7C13,yes
+Pyoji,Music,G15,GUITAR,14,17,37,14,R2C9 to R7C14,yes
+Pyoji,Music,H15,HARP,14,17,37,14,R5C7 to R5C10,yes
+Pyoji,Music,I15,CELLO,14,17,37,14,R11C9 to R11C13,yes
+Pyoji,Music,J15,TUNE,14,17,37,14,R9C8 to R9C11,yes
+Pyoji,Music,K15,SONG,14,17,37,14,R11C5 to R14C8,yes
+Pyoji,Music,L15,BEAT,14,17,37,14,R2C10 to R2C13,yes
+Pyoji,Music,M15,NOTE,14,17,37,14,R6C11 to R9C11,yes
+Pyoji,Music,N15,BAND,14,17,37,14,R12C2 to R12C5,yes
+Pyoji,Music,O15,KEY,14,17,37,14,R11C14 to R13C12,yes
+Pyoji,Music,P15,MELODY,14,17,37,14,R10C4 to R10C9,yes
+Pyoji,Workshop,B16,SAW,15,18,38,14,R1C11 to R1C13,yes
+Pyoji,Workshop,B16,SAW,15,18,38,14,R4C9 to R2C9,no
+Pyoji,Workshop,C16,NAIL,15,18,38,14,R9C8 to R9C11,yes
+Pyoji,Workshop,D16,DRILL,15,18,38,14,R10C4 to R10C8,yes
+Pyoji,Workshop,E16,HAMMER,15,18,38,14,R2C8 to R7C13,yes
+Pyoji,Workshop,F16,SCREW,15,18,38,14,R12C5 to R12C9,yes
+Pyoji,Workshop,G16,WRENCH,15,18,38,14,R2C9 to R7C14,yes
+Pyoji,Workshop,H16,TOOL,15,18,38,14,R10C11 to R13C14,yes
+Pyoji,Workshop,I16,WOOD,15,18,38,14,R1C13 to R4C13,yes
+Pyoji,Workshop,J16,BENCH,15,18,38,14,R3C6 to R7C10,yes
+Pyoji,Workshop,K16,PAINT,15,18,38,14,R14C3 to R14C7,yes
+Pyoji,Workshop,L16,BRUSH,15,18,38,14,R5C1 to R9C5,yes
+Pyoji,Workshop,M16,GLUE,15,18,38,14,R1C4 to R1C7,yes
+Pyoji,Workshop,N16,BOLT,15,18,38,14,R2C2 to R2C5,yes
+Pyoji,Workshop,O16,PEG,15,18,38,14,R11C7 to R13C9,yes
+Pyoji,Workshop,P16,PLANK,15,18,38,14,R7C7 to R11C11,yes
+Pyoji,Train station,B17,RAIL,16,19,39,14,R7C6 to R7C9,yes
+Pyoji,Train station,C17,TICKET,16,19,39,14,R2C9 to R7C14,yes
+Pyoji,Train station,D17,WHEEL,16,19,39,14,R4C3 to R4C7,yes
+Pyoji,Train station,E17,TRACK,16,19,39,14,R7C13 to R11C9,yes
+Pyoji,Train station,F17,TRAIN,16,19,39,14,R2C7 to R6C11,yes
+Pyoji,Train station,G17,BRAKE,16,19,39,14,R2C8 to R6C8,yes
+Pyoji,Train station,H17,COACH,16,19,39,14,R6C9 to R10C13,yes
+Pyoji,Train station,I17,SEAT,16,19,39,14,R9C2 to R12C5,yes
+Pyoji,Train station,J17,SIGNAL,16,19,39,14,R10C4 to R10C9,yes
+Pyoji,Train station,K17,TUNNEL,16,19,39,14,R2C9 to R2C14,yes
+Pyoji,Train station,L17,BRIDGE,16,19,39,14,R6C2 to R11C7,yes
+Pyoji,Train station,M17,ENGINE,16,19,39,14,R4C5 to R9C10,yes
+Pyoji,Train station,N17,STOP,16,19,39,14,R10C4 to R13C7,yes
+Pyoji,Train station,O17,PLATFORM,16,19,39,14,R2C6 to R9C13,yes
+Pyoji,Train station,P17,BELL,16,19,39,14,R1C13 to R4C13,yes
+Pyoji,Playground,B18,SWING,17,20,40,14,R2C9 to R6C13,yes
+Pyoji,Playground,C18,SLIDE,17,20,40,14,R14C3 to R14C7,yes
+Pyoji,Playground,D18,HOOP,17,20,40,14,R8C2 to R8C5,yes
+Pyoji,Playground,E18,BALL,17,20,40,14,R1C3 to R1C6,yes
+Pyoji,Playground,F18,PARK,17,20,40,14,R2C7 to R5C10,yes
+Pyoji,Playground,G18,JUMP,17,20,40,14,R4C2 to R7C2,yes
+Pyoji,Playground,H18,PLAY,17,20,40,14,R6C12 to R9C9,yes
+Pyoji,Playground,I18,RACE,17,20,40,14,R4C9 to R7C6,yes
+Pyoji,Playground,J18,CLIMB,17,20,40,14,R10C4 to R10C8,yes
+Pyoji,Playground,K18,RUN,17,20,40,14,R8C1 to R10C3,yes
+Pyoji,Playground,L18,HOP,17,20,40,14,R6C10 to R6C12,yes
+Pyoji,Playground,M18,SKIP,17,20,40,14,R2C8 to R5C11,yes
+Pyoji,Playground,N18,CATCH,17,20,40,14,R10C4 to R14C8,yes
+Pyoji,Playground,O18,GAME,17,20,40,14,R1C13 to R4C13,yes
+Pyoji,Playground,P18,TEAM,17,20,40,14,R11C8 to R11C11,yes
+Pyoji,Aquarium,B19,FISH,18,21,41,14,R3C5 to R6C8,yes
+Pyoji,Aquarium,C19,SHARK,18,21,41,14,R4C9 to R8C9,yes
+Pyoji,Aquarium,D19,SEAL,18,21,41,14,R4C9 to R7C6,yes
+Pyoji,Aquarium,E19,EEL,18,21,41,14,R8C2 to R8C4,yes
+Pyoji,Aquarium,F19,WHALE,18,21,41,14,R1C3 to R1C7,yes
+Pyoji,Aquarium,G19,RAY,18,21,41,14,R10C6 to R12C4,yes
+Pyoji,Aquarium,H19,SQUID,18,21,41,14,R4C5 to R8C1,yes
+Pyoji,Aquarium,I19,TURTLE,18,21,41,14,R10C4 to R10C9,yes
+Pyoji,Aquarium,J19,CORAL,18,21,41,14,R14C4 to R14C8,yes
+Pyoji,Aquarium,K19,KELP,18,21,41,14,R9C14 to R12C11,yes
+Pyoji,Aquarium,L19,DOLPHIN,18,21,41,14,R2C8 to R8C14,yes
+Pyoji,Aquarium,M19,OTTER,18,21,41,14,R9C6 to R13C10,yes
+Pyoji,Aquarium,N19,SHRIMP,18,21,41,14,R8C12 to R13C7,yes
+Pyoji,Aquarium,O19,SEAHORSE,18,21,41,14,R2C6 to R9C13,yes
+Pyoji,Aquarium,P19,CLAM,18,21,41,14,R1C13 to R4C13,yes
+Pyoji,Campsite,B20,TENT,19,22,42,14,R9C11 to R12C11,yes
+Pyoji,Campsite,C20,LAMP,19,22,42,14,R7C6 to R7C9,yes
+Pyoji,Campsite,D20,TRAIL,19,22,42,14,R10C4 to R10C8,yes
+Pyoji,Campsite,E20,PACK,19,22,42,14,R5C10 to R8C10,yes
+Pyoji,Campsite,F20,FIRE,19,22,42,14,R11C6 to R14C6,yes
+Pyoji,Campsite,G20,LAKE,19,22,42,14,R3C9 to R3C12,yes
+Pyoji,Campsite,H20,RIVER,19,22,42,14,R12C5 to R12C9,yes
+Pyoji,Campsite,I20,HILL,19,22,42,14,R11C5 to R14C8,yes
+Pyoji,Campsite,J20,ROCK,19,22,42,14,R8C2 to R8C5,yes
+Pyoji,Campsite,K20,STICK,19,22,42,14,R7C12 to R11C8,yes
+Pyoji,Campsite,L20,COMPASS,19,22,42,14,R2C7 to R8C13,yes
+Pyoji,Campsite,M20,PADDLE,19,22,42,14,R2C9 to R7C14,yes
+Pyoji,Campsite,N20,CANOE,19,22,42,14,R11C9 to R11C13,yes
+Pyoji,Campsite,O20,TORCH,19,22,42,14,R5C1 to R9C5,yes
+Pyoji,Campsite,P20,BOOTS,19,22,42,14,R2C8 to R6C8,yes
+Pyoji,Home,B21,DOOR,20,23,43,14,R6C8 to R6C11,yes
+Pyoji,Home,C21,ROOM,20,23,43,14,R5C4 to R8C1,yes
+Pyoji,Home,D21,TABLE,20,23,43,14,R10C4 to R10C8,yes
+Pyoji,Home,E21,BED,20,23,43,14,R11C12 to R13C14,yes
+Pyoji,Home,F21,WINDOW,20,23,43,14,R2C8 to R7C13,yes
+Pyoji,Home,G21,RUG,20,23,43,14,R12C7 to R14C7,yes
+Pyoji,Home,H21,WALL,20,23,43,14,R7C13 to R10C10,yes
+Pyoji,Home,I21,ROOF,20,23,43,14,R2C3 to R5C6,yes
+Pyoji,Home,J21,LAMP,20,23,43,14,R9C11 to R12C11,yes
+Pyoji,Home,K21,SOFA,20,23,43,14,R5C9 to R8C9,yes
+Pyoji,Home,L21,STAIRS,20,23,43,14,R2C9 to R7C14,yes
+Pyoji,Home,M21,PORCH,20,23,43,14,R12C5 to R12C9,yes
+Pyoji,Home,N21,BOWL,20,23,43,14,R9C8 to R9C11,yes
+Pyoji,Home,O21,CUP,20,23,43,14,R2C11 to R2C13,yes
+Pyoji,Home,P21,SPOON,20,23,43,14,R3C6 to R7C10,yes
+Word Puzzle Generator,Fruit stall,B2,APPLE,1,2,22,15,R2C5 to R6C9,yes
+Word Puzzle Generator,Fruit stall,C2,PEAR,1,2,22,15,R4C3 to R1C6,yes
+Word Puzzle Generator,Fruit stall,D2,PLUM,1,2,22,15,R4C7 to R7C7,yes
+Word Puzzle Generator,Fruit stall,E2,MELON,1,2,22,15,R11C1 to R11C5,yes
+Word Puzzle Generator,Fruit stall,F2,MANGO,1,2,22,15,R6C5 to R10C9,yes
+Word Puzzle Generator,Fruit stall,G2,PEACH,1,2,22,15,R8C10 to R12C10,yes
+Word Puzzle Generator,Fruit stall,H2,BERRY,1,2,22,15,R6C8 to R6C12,yes
+Word Puzzle Generator,Fruit stall,I2,BANANA,1,2,22,15,R8C6 to R13C6,yes
+Word Puzzle Generator,Fruit stall,J2,LIME,1,2,22,15,R3C1 to R3C4,yes
+Word Puzzle Generator,Fruit stall,K2,LEMON,1,2,22,15,R5C8 to R9C12,yes
+Word Puzzle Generator,Fruit stall,L2,ORANGE,1,2,22,15,R11C4 to R6C9,yes
+Word Puzzle Generator,Fruit stall,M2,CHERRY,1,2,22,15,R4C9 to R9C9,yes
+Word Puzzle Generator,Fruit stall,N2,GRAPE,1,2,22,15,R13C4 to R13C8,yes
+Word Puzzle Generator,Fruit stall,O2,FIG,1,2,22,15,R4C13 to R4C15,yes
+Word Puzzle Generator,Fruit stall,P2,APRICOT,1,2,22,15,R11C6 to R11C12,yes
+Word Puzzle Generator,Bakery,B3,BREAD,2,3,22,15,R11C8 to R15C12,yes
+Word Puzzle Generator,Bakery,C3,LOAF,2,3,22,15,R6C8 to R9C8,yes
+Word Puzzle Generator,Bakery,D3,YEAST,2,3,22,15,R13C9 to R13C13,yes
+Word Puzzle Generator,Bakery,E3,FLOUR,2,3,22,15,R7C6 to R7C10,yes
+Word Puzzle Generator,Bakery,F3,ROLL,2,3,22,15,R3C4 to R6C7,yes
+Word Puzzle Generator,Bakery,G3,MUFFIN,2,3,22,15,R6C9 to R11C9,yes
+Word Puzzle Generator,Bakery,H3,DOUGH,2,3,22,15,R5C5 to R1C9,yes
+Word Puzzle Generator,Bakery,I3,CAKE,2,3,22,15,R5C10 to R2C13,yes
+Word Puzzle Generator,Bakery,J3,COOKIE,2,3,22,15,R4C4 to R4C9,yes
+Word Puzzle Generator,Bakery,K3,PIE,2,3,22,15,R2C5 to R2C7,yes
+Word Puzzle Generator,Bakery,L3,TART,2,3,22,15,R10C13 to R13C13,yes
+Word Puzzle Generator,Bakery,M3,CRUST,2,3,22,15,R5C10 to R5C14,yes
+Word Puzzle Generator,Bakery,N3,OVEN,2,3,22,15,R4C5 to R1C8,yes
+Word Puzzle Generator,Bakery,O3,BUN,2,3,22,15,R4C12 to R6C12,yes
+Word Puzzle Generator,Bakery,P3,BISCUIT,2,3,22,15,R11C8 to R5C14,yes
+Word Puzzle Generator,Vegetable patch,B4,KALE,3,4,22,15,R11C5 to R8C8,yes
+Word Puzzle Generator,Vegetable patch,C4,ONION,3,4,22,15,R7C11 to R11C11,yes
+Word Puzzle Generator,Vegetable patch,D4,BEET,3,4,22,15,R1C2 to R4C5,yes
+Word Puzzle Generator,Vegetable patch,E4,CARROT,3,4,22,15,R7C5 to R2C10,yes
+Word Puzzle Generator,Vegetable patch,F4,BEAN,3,4,22,15,R3C11 to R6C14,yes
+Word Puzzle Generator,Vegetable patch,G4,RADISH,3,4,22,15,R6C5 to R6C10,yes
+Word Puzzle Generator,Vegetable patch,H4,CORN,3,4,22,15,R4C6 to R4C9,yes
+Word Puzzle Generator,Vegetable patch,I4,PEAS,3,4,22,15,R7C4 to R10C7,yes
+Word Puzzle Generator,Vegetable patch,J4,SQUASH,3,4,22,15,R6C9 to R1C14,yes
+Word Puzzle Generator,Vegetable patch,K4,CELERY,3,4,22,15,R2C2 to R2C7,yes
+Word Puzzle Generator,Vegetable patch,L4,TOMATO,3,4,22,15,R2C8 to R7C13,yes
+Word Puzzle Generator,Vegetable patch,M4,PEPPER,3,4,22,15,R8C4 to R8C9,yes
+Word Puzzle Generator,Vegetable patch,N4,POTATO,3,4,22,15,R8C10 to R3C15,yes
+Word Puzzle Generator,Vegetable patch,O4,LEEK,3,4,22,15,R10C3 to R7C6,yes
+Word Puzzle Generator,Vegetable patch,P4,CABBAGE,3,4,22,15,R2C2 to R8C8,yes
+Word Puzzle Generator,Flower shop,B5,ROSE,4,5,22,15,R4C11 to R7C14,yes
+Word Puzzle Generator,Flower shop,C5,TULIP,4,5,22,15,R2C9 to R6C9,yes
+Word Puzzle Generator,Flower shop,D5,LILY,4,5,22,15,R13C11 to R10C14,yes
+Word Puzzle Generator,Flower shop,E5,VIOLET,4,5,22,15,R6C8 to R1C13,yes
+Word Puzzle Generator,Flower shop,F5,DAISY,4,5,22,15,R2C14 to R6C14,yes
+Word Puzzle Generator,Flower shop,G5,POPPY,4,5,22,15,R9C6 to R5C10,yes
+Word Puzzle Generator,Flower shop,H5,IRIS,4,5,22,15,R12C12 to R15C12,yes
+Word Puzzle Generator,Flower shop,I5,PANSY,4,5,22,15,R6C10 to R6C14,yes
+Word Puzzle Generator,Flower shop,J5,ORCHID,4,5,22,15,R4C10 to R4C15,yes
+Word Puzzle Generator,Flower shop,K5,ASTER,4,5,22,15,R1C11 to R1C15,yes
+Word Puzzle Generator,Flower shop,L5,PEONY,4,5,22,15,R6C10 to R10C14,yes
+Word Puzzle Generator,Flower shop,M5,FERN,4,5,22,15,R9C10 to R9C13,yes
+Word Puzzle Generator,Flower shop,N5,STEM,4,5,22,15,R8C8 to R8C11,yes
+Word Puzzle Generator,Flower shop,O5,LEAF,4,5,22,15,R10C9 to R10C12,yes
+Word Puzzle Generator,Flower shop,P5,PETAL,4,5,22,15,R6C9 to R10C9,yes
+Word Puzzle Generator,Beach,B6,SHELL,5,6,23,15,R8C11 to R12C15,yes
+Word Puzzle Generator,Beach,C6,SHORE,5,6,23,15,R8C11 to R4C15,yes
+Word Puzzle Generator,Beach,D6,SAND,5,6,23,15,R9C5 to R6C8,yes
+Word Puzzle Generator,Beach,E6,WAVE,5,6,23,15,R6C12 to R9C15,yes
+Word Puzzle Generator,Beach,F6,TIDE,5,6,23,15,R4C12 to R4C15,yes
+Word Puzzle Generator,Beach,G6,TOWEL,5,6,23,15,R1C15 to R5C15,yes
+Word Puzzle Generator,Beach,H6,DUNE,5,6,23,15,R5C5 to R8C8,yes
+Word Puzzle Generator,Beach,I6,COAST,5,6,23,15,R1C11 to R1C15,yes
+Word Puzzle Generator,Beach,J6,CRAB,5,6,23,15,R6C4 to R9C7,yes
+Word Puzzle Generator,Beach,K6,REEF,5,6,23,15,R9C13 to R12C13,yes
+Word Puzzle Generator,Beach,L6,SURF,5,6,23,15,R9C5 to R12C8,yes
+Word Puzzle Generator,Beach,M6,FOAM,5,6,23,15,R8C4 to R8C7,yes
+Word Puzzle Generator,Beach,N6,SUN,5,6,23,15,R9C9 to R11C11,yes
+Word Puzzle Generator,Beach,O6,SHADE,5,6,23,15,R7C11 to R7C15,yes
+Word Puzzle Generator,Beach,P6,BUCKET,5,6,23,15,R10C9 to R10C14,yes
+Word Puzzle Generator,Harbor,B7,BOAT,6,7,23,15,R3C12 to R6C12,yes
+Word Puzzle Generator,Harbor,C7,SHIP,6,7,23,15,R2C1 to R5C4,yes
+Word Puzzle Generator,Harbor,D7,FERRY,6,7,23,15,R8C5 to R8C9,yes
+Word Puzzle Generator,Harbor,E7,MAST,6,7,23,15,R9C6 to R9C9,yes
+Word Puzzle Generator,Harbor,F7,SAIL,6,7,23,15,R2C1 to R2C4,yes
+Word Puzzle Generator,Harbor,G7,ROPE,6,7,23,15,R5C2 to R5C5,yes
+Word Puzzle Generator,Harbor,G7,ROPE,6,7,23,15,R8C8 to R5C5,no
+Word Puzzle Generator,Harbor,H7,ANCHOR,6,7,23,15,R3C8 to R8C8,yes
+Word Puzzle Generator,Harbor,I7,PIER,6,7,23,15,R5C4 to R8C4,yes
+Word Puzzle Generator,Harbor,J7,PORT,6,7,23,15,R6C6 to R9C9,yes
+Word Puzzle Generator,Harbor,K7,DECK,6,7,23,15,R10C4 to R10C7,yes
+Word Puzzle Generator,Harbor,L7,BUOY,6,7,23,15,R5C6 to R8C9,yes
+Word Puzzle Generator,Harbor,M7,CARGO,6,7,23,15,R10C6 to R6C10,yes
+Word Puzzle Generator,Harbor,N7,DOCK,6,7,23,15,R10C4 to R13C7,yes
+Word Puzzle Generator,Harbor,O7,FLAG,6,7,23,15,R1C4 to R4C4,yes
+Word Puzzle Generator,Harbor,P7,CAPTAIN,6,7,23,15,R5C8 to R5C14,yes
+Word Puzzle Generator,Forest,B8,MAPLE,7,8,23,15,R4C3 to R8C7,yes
+Word Puzzle Generator,Forest,C8,OAK,7,8,23,15,R4C4 to R6C4,no
+Word Puzzle Generator,Forest,C8,OAK,7,8,23,15,R12C7 to R14C9,yes
+Word Puzzle Generator,Forest,D8,PINE,7,8,23,15,R6C5 to R9C5,yes
+Word Puzzle Generator,Forest,E8,BIRCH,7,8,23,15,R2C3 to R2C7,yes
+Word Puzzle Generator,Forest,F8,FIR,7,8,23,15,R1C10 to R3C12,no
+Word Puzzle Generator,Forest,F8,FIR,7,8,23,15,R13C11 to R15C11,yes
+Word Puzzle Generator,Forest,G8,CEDAR,7,8,23,15,R5C1 to R5C5,yes
+Word Puzzle Generator,Forest,H8,BARK,7,8,23,15,R6C1 to R6C4,yes
+Word Puzzle Generator,Forest,I8,TWIG,7,8,23,15,R12C9 to R15C12,yes
+Word Puzzle Generator,Forest,J8,BRANCH,7,8,23,15,R7C2 to R2C7,yes
+Word Puzzle Generator,Forest,K8,ACORN,7,8,23,15,R2C2 to R6C6,yes
+Word Puzzle Generator,Forest,L8,CONE,7,8,23,15,R12C2 to R12C5,yes
+Word Puzzle Generator,Forest,M8,ROOT,7,8,23,15,R12C6 to R12C9,yes
+Word Puzzle Generator,Forest,N8,MOSS,7,8,23,15,R13C2 to R10C5,yes
+Word Puzzle Generator,Forest,O8,SHADE,7,8,23,15,R1C7 to R5C7,yes
+Word Puzzle Generator,Forest,P8,PATH,7,8,23,15,R14C7 to R11C10,yes
+Word Puzzle Generator,Farm,B9,COW,8,9,23,15,R8C10 to R8C12,yes
+Word Puzzle Generator,Farm,C9,SHEEP,8,9,23,15,R14C2 to R14C6,yes
+Word Puzzle Generator,Farm,D9,GOAT,8,9,23,15,R7C3 to R10C3,yes
+Word Puzzle Generator,Farm,E9,HORSE,8,9,23,15,R11C11 to R7C15,yes
+Word Puzzle Generator,Farm,F9,HEN,8,9,23,15,R13C3 to R15C5,yes
+Word Puzzle Generator,Farm,G9,CHICK,8,9,23,15,R8C10 to R12C10,yes
+Word Puzzle Generator,Farm,H9,DUCK,8,9,23,15,R2C15 to R5C15,yes
+Word Puzzle Generator,Farm,I9,RABBIT,8,9,23,15,R10C2 to R5C7,yes
+Word Puzzle Generator,Farm,J9,BARN,8,9,23,15,R4C8 to R7C8,yes
+Word Puzzle Generator,Farm,K9,FIELD,8,9,23,15,R5C5 to R9C9,yes
+Word Puzzle Generator,Farm,L9,HAY,8,9,23,15,R13C3 to R11C5,yes
+Word Puzzle Generator,Farm,M9,WHEAT,8,9,23,15,R10C11 to R14C11,yes
+Word Puzzle Generator,Farm,N9,FENCE,8,9,23,15,R6C7 to R10C7,yes
+Word Puzzle Generator,Farm,O9,LAMB,8,9,23,15,R13C10 to R13C13,yes
+Word Puzzle Generator,Farm,P9,TRACTOR,8,9,23,15,R5C7 to R11C13,yes
+Word Puzzle Generator,Bird hide,B10,OWL,9,10,24,15,R11C9 to R11C11,yes
+Word Puzzle Generator,Bird hide,C10,ROBIN,9,10,24,15,R6C3 to R10C7,yes
+Word Puzzle Generator,Bird hide,D10,EAGLE,9,10,24,15,R8C1 to R12C5,yes
+Word Puzzle Generator,Bird hide,E10,FINCH,9,10,24,15,R8C12 to R12C12,yes
+Word Puzzle Generator,Bird hide,F10,WREN,9,10,24,15,R9C1 to R12C4,yes
+Word Puzzle Generator,Bird hide,G10,JAY,9,10,24,15,R8C2 to R8C4,yes
+Word Puzzle Generator,Bird hide,H10,STORK,9,10,24,15,R12C6 to R12C10,yes
+Word Puzzle Generator,Bird hide,I10,GOOSE,9,10,24,15,R13C7 to R9C11,yes
+Word Puzzle Generator,Bird hide,J10,HERON,9,10,24,15,R11C5 to R15C5,yes
+Word Puzzle Generator,Bird hide,K10,CROW,9,10,24,15,R11C2 to R14C2,yes
+Word Puzzle Generator,Bird hide,L10,SWAN,9,10,24,15,R12C6 to R9C9,yes
+Word Puzzle Generator,Bird hide,M10,HAWK,9,10,24,15,R11C5 to R8C8,yes
+Word Puzzle Generator,Bird hide,N10,PARROT,9,10,24,15,R7C2 to R12C7,yes
+Word Puzzle Generator,Bird hide,O10,CRANE,9,10,24,15,R12C1 to R12C5,yes
+Word Puzzle Generator,Bird hide,P10,PIGEON,9,10,24,15,R15C2 to R10C7,yes
+Word Puzzle Generator,Sky,B11,CLOUD,10,11,24,15,R9C11 to R13C11,yes
+Word Puzzle Generator,Sky,C11,RAIN,10,11,24,15,R5C6 to R5C9,yes
+Word Puzzle Generator,Sky,C11,RAIN,10,11,24,15,R14C9 to R14C12,no
+Word Puzzle Generator,Sky,D11,SNOW,10,11,24,15,R11C6 to R11C9,yes
+Word Puzzle Generator,Sky,E11,HAIL,10,11,24,15,R6C10 to R9C13,yes
+Word Puzzle Generator,Sky,F11,STORM,10,11,24,15,R11C6 to R15C10,yes
+Word Puzzle Generator,Sky,G11,THUNDER,10,11,24,15,R12C9 to R12C15,yes
+Word Puzzle Generator,Sky,H11,LIGHTNING,10,11,24,15,R7C12 to R15C12,yes
+Word Puzzle Generator,Sky,I11,WIND,10,11,24,15,R7C7 to R4C10,yes
+Word Puzzle Generator,Sky,J11,MIST,10,11,24,15,R12C4 to R12C7,yes
+Word Puzzle Generator,Sky,K11,RAINBOW,10,11,24,15,R14C9 to R14C15,yes
+Word Puzzle Generator,Sky,L11,BREEZE,10,11,24,15,R6C5 to R1C10,yes
+Word Puzzle Generator,Sky,M11,SLEET,10,11,24,15,R1C6 to R5C10,yes
+Word Puzzle Generator,Sky,N11,FROST,10,11,24,15,R13C6 to R13C10,yes
+Word Puzzle Generator,Sky,O11,FOG,10,11,24,15,R13C6 to R15C6,yes
+Word Puzzle Generator,Sky,P11,SUN,10,11,24,15,R3C7 to R5C9,yes
+Word Puzzle Generator,Night,B12,MOON,11,12,24,15,R8C9 to R11C9,yes
+Word Puzzle Generator,Night,C12,STAR,11,12,24,15,R5C6 to R2C9,yes
+Word Puzzle Generator,Night,D12,COMET,11,12,24,15,R4C8 to R4C12,yes
+Word Puzzle Generator,Night,E12,PLANET,11,12,24,15,R7C8 to R7C13,yes
+Word Puzzle Generator,Night,F12,SKY,11,12,24,15,R4C13 to R6C15,yes
+Word Puzzle Generator,Night,G12,SPACE,11,12,24,15,R1C8 to R5C8,yes
+Word Puzzle Generator,Night,H12,ORBIT,11,12,24,15,R13C9 to R13C13,yes
+Word Puzzle Generator,Night,I12,GALAXY,11,12,24,15,R6C10 to R6C15,yes
+Word Puzzle Generator,Night,J12,DUST,11,12,24,15,R7C4 to R4C7,yes
+Word Puzzle Generator,Night,K12,METEOR,11,12,24,15,R12C9 to R12C14,yes
+Word Puzzle Generator,Night,L12,ROCKET,11,12,24,15,R8C8 to R13C13,yes
+Word Puzzle Generator,Night,M12,TELESCOPE,11,12,24,15,R4C12 to R12C12,yes
+Word Puzzle Generator,Night,N12,EARTH,11,12,24,15,R1C9 to R5C13,yes
+Word Puzzle Generator,Night,O12,MARS,11,12,24,15,R2C6 to R5C6,yes
+Word Puzzle Generator,Night,P12,VENUS,11,12,24,15,R1C4 to R1C8,yes
+Word Puzzle Generator,Library,B13,BOOK,12,13,24,15,R14C5 to R14C8,yes
+Word Puzzle Generator,Library,C13,PAGE,12,13,24,15,R3C5 to R6C5,yes
+Word Puzzle Generator,Library,D13,COVER,12,13,24,15,R9C9 to R13C9,yes
+Word Puzzle Generator,Library,E13,STORY,12,13,24,15,R7C11 to R11C11,yes
+Word Puzzle Generator,Library,F13,SHELF,12,13,24,15,R6C2 to R10C6,yes
+Word Puzzle Generator,Library,G13,READER,12,13,24,15,R12C8 to R12C13,yes
+Word Puzzle Generator,Library,H13,AUTHOR,12,13,24,15,R7C8 to R12C8,yes
+Word Puzzle Generator,Library,I13,TITLE,12,13,24,15,R8C12 to R12C12,yes
+Word Puzzle Generator,Library,J13,POEM,12,13,24,15,R8C7 to R11C7,yes
+Word Puzzle Generator,Library,K13,PAPER,12,13,24,15,R8C7 to R4C11,yes
+Word Puzzle Generator,Library,L13,NOVEL,12,13,24,15,R15C6 to R11C10,yes
+Word Puzzle Generator,Library,M13,ATLAS,12,13,24,15,R4C5 to R8C9,yes
+Word Puzzle Generator,Library,N13,CHAPTER,12,13,24,15,R5C15 to R11C15,yes
+Word Puzzle Generator,Library,O13,INDEX,12,13,24,15,R5C7 to R5C11,yes
+Word Puzzle Generator,Library,P13,MAP,12,13,24,15,R8C13 to R8C15,yes
+Word Puzzle Generator,School,B14,DESK,13,14,25,15,R8C5 to R11C5,yes
+Word Puzzle Generator,School,C14,CHAIR,13,14,25,15,R11C1 to R15C5,yes
+Word Puzzle Generator,School,D14,CHALK,13,14,25,15,R11C1 to R11C5,yes
+Word Puzzle Generator,School,E14,GLUE,13,14,25,15,R13C9 to R13C12,yes
+Word Puzzle Generator,School,F14,PENCIL,13,14,25,15,R8C1 to R13C1,yes
+Word Puzzle Generator,School,G14,ERASER,13,14,25,15,R9C1 to R4C6,yes
+Word Puzzle Generator,School,H14,RULER,13,14,25,15,R11C8 to R15C12,yes
+Word Puzzle Generator,School,I14,CLASS,13,14,25,15,R7C1 to R3C5,yes
+Word Puzzle Generator,School,J14,TEACHER,13,14,25,15,R15C6 to R15C12,yes
+Word Puzzle Generator,School,K14,LESSON,13,14,25,15,R6C2 to R6C7,yes
+Word Puzzle Generator,School,L14,LUNCH,13,14,25,15,R4C5 to R8C9,yes
+Word Puzzle Generator,School,M14,BAG,13,14,25,15,R7C2 to R7C4,yes
+Word Puzzle Generator,School,N14,BELL,13,14,25,15,R14C1 to R11C4,yes
+Word Puzzle Generator,School,O14,BOARD,13,14,25,15,R8C11 to R4C15,yes
+Word Puzzle Generator,School,P14,CLOCK,13,14,25,15,R7C5 to R7C9,yes
+Word Puzzle Generator,Music,B15,DRUM,14,15,25,15,R2C6 to R2C9,yes
+Word Puzzle Generator,Music,C15,PIANO,14,15,25,15,R5C5 to R5C9,yes
+Word Puzzle Generator,Music,D15,FLUTE,14,15,25,15,R8C11 to R12C15,yes
+Word Puzzle Generator,Music,E15,HORN,14,15,25,15,R4C12 to R4C15,yes
+Word Puzzle Generator,Music,F15,VIOLIN,14,15,25,15,R3C7 to R8C12,yes
+Word Puzzle Generator,Music,G15,GUITAR,14,15,25,15,R9C9 to R4C14,yes
+Word Puzzle Generator,Music,H15,HARP,14,15,25,15,R4C12 to R1C15,yes
+Word Puzzle Generator,Music,I15,CELLO,14,15,25,15,R3C8 to R3C12,yes
+Word Puzzle Generator,Music,J15,TUNE,14,15,25,15,R2C15 to R5C15,yes
+Word Puzzle Generator,Music,K15,SONG,14,15,25,15,R4C11 to R1C14,yes
+Word Puzzle Generator,Music,L15,BEAT,14,15,25,15,R11C15 to R14C15,yes
+Word Puzzle Generator,Music,M15,NOTE,14,15,25,15,R8C12 to R5C15,yes
+Word Puzzle Generator,Music,N15,BAND,14,15,25,15,R6C6 to R6C9,yes
+Word Puzzle Generator,Music,O15,KEY,14,15,25,15,R5C2 to R7C4,yes
+Word Puzzle Generator,Music,P15,MELODY,14,15,25,15,R2C9 to R7C9,yes
+Word Puzzle Generator,Workshop,B16,SAW,15,16,25,15,R6C7 to R8C9,yes
+Word Puzzle Generator,Workshop,C16,NAIL,15,16,25,15,R7C7 to R7C10,yes
+Word Puzzle Generator,Workshop,D16,DRILL,15,16,25,15,R4C3 to R8C7,yes
+Word Puzzle Generator,Workshop,E16,HAMMER,15,16,25,15,R7C14 to R12C14,yes
+Word Puzzle Generator,Workshop,F16,SCREW,15,16,25,15,R5C2 to R5C6,yes
+Word Puzzle Generator,Workshop,G16,WRENCH,15,16,25,15,R8C12 to R13C12,yes
+Word Puzzle Generator,Workshop,H16,TOOL,15,16,25,15,R10C3 to R7C6,yes
+Word Puzzle Generator,Workshop,I16,WOOD,15,16,25,15,R7C2 to R10C5,yes
+Word Puzzle Generator,Workshop,J16,BENCH,15,16,25,15,R9C9 to R13C13,yes
+Word Puzzle Generator,Workshop,K16,PAINT,15,16,25,15,R14C9 to R10C13,yes
+Word Puzzle Generator,Workshop,L16,BRUSH,15,16,25,15,R4C4 to R8C4,yes
+Word Puzzle Generator,Workshop,M16,GLUE,15,16,25,15,R13C7 to R10C10,yes
+Word Puzzle Generator,Workshop,N16,BOLT,15,16,25,15,R9C9 to R6C12,yes
+Word Puzzle Generator,Workshop,O16,PEG,15,16,25,15,R11C7 to R13C7,yes
+Word Puzzle Generator,Workshop,P16,PLANK,15,16,25,15,R9C6 to R5C10,yes
+Word Puzzle Generator,Train station,B17,RAIL,16,17,25,15,R12C5 to R15C8,yes
+Word Puzzle Generator,Train station,C17,TICKET,16,17,25,15,R11C7 to R6C12,yes
+Word Puzzle Generator,Train station,D17,WHEEL,16,17,25,15,R5C11 to R9C11,yes
+Word Puzzle Generator,Train station,E17,TRACK,16,17,25,15,R13C4 to R9C8,yes
+Word Puzzle Generator,Train station,F17,TRAIN,16,17,25,15,R12C9 to R8C13,yes
+Word Puzzle Generator,Train station,G17,BRAKE,16,17,25,15,R8C9 to R12C13,yes
+Word Puzzle Generator,Train station,H17,COACH,16,17,25,15,R2C15 to R6C15,yes
+Word Puzzle Generator,Train station,I17,SEAT,16,17,25,15,R15C4 to R12C7,yes
+Word Puzzle Generator,Train station,J17,SIGNAL,16,17,25,15,R6C5 to R11C5,yes
+Word Puzzle Generator,Train station,K17,TUNNEL,16,17,25,15,R12C2 to R7C7,yes
+Word Puzzle Generator,Train station,L17,BRIDGE,16,17,25,15,R8C1 to R8C6,yes
+Word Puzzle Generator,Train station,M17,ENGINE,16,17,25,15,R2C6 to R7C11,yes
+Word Puzzle Generator,Train station,N17,STOP,16,17,25,15,R6C1 to R3C4,no
+Word Puzzle Generator,Train station,N17,STOP,16,17,25,15,R6C5 to R3C8,yes
+Word Puzzle Generator,Train station,O17,PLATFORM,16,17,25,15,R11C4 to R11C11,yes
+Word Puzzle Generator,Train station,P17,BELL,16,17,25,15,R14C2 to R11C5,yes
+Word Puzzle Generator,Playground,B18,SWING,17,18,26,15,R14C4 to R10C8,yes
+Word Puzzle Generator,Playground,C18,SLIDE,17,18,26,15,R10C4 to R14C8,yes
+Word Puzzle Generator,Playground,D18,HOOP,17,18,26,15,R4C14 to R7C14,yes
+Word Puzzle Generator,Playground,E18,BALL,17,18,26,15,R11C2 to R11C5,yes
+Word Puzzle Generator,Playground,F18,PARK,17,18,26,15,R10C3 to R13C3,yes
+Word Puzzle Generator,Playground,G18,JUMP,17,18,26,15,R9C5 to R9C8,yes
+Word Puzzle Generator,Playground,H18,PLAY,17,18,26,15,R2C3 to R5C6,yes
+Word Puzzle Generator,Playground,I18,RACE,17,18,26,15,R1C3 to R4C6,yes
+Word Puzzle Generator,Playground,J18,CLIMB,17,18,26,15,R12C4 to R8C8,yes
+Word Puzzle Generator,Playground,K18,RUN,17,18,26,15,R10C5 to R8C7,yes
+Word Puzzle Generator,Playground,L18,HOP,17,18,26,15,R9C12 to R7C14,yes
+Word Puzzle Generator,Playground,M18,SKIP,17,18,26,15,R14C4 to R14C7,yes
+Word Puzzle Generator,Playground,N18,CATCH,17,18,26,15,R3C5 to R7C5,yes
+Word Puzzle Generator,Playground,O18,GAME,17,18,26,15,R1C6 to R4C6,yes
+Word Puzzle Generator,Playground,P18,TEAM,17,18,26,15,R4C2 to R1C5,yes
+Word Puzzle Generator,Aquarium,B19,FISH,18,19,26,15,R2C10 to R5C10,yes
+Word Puzzle Generator,Aquarium,C19,SHARK,18,19,26,15,R9C2 to R5C6,yes
+Word Puzzle Generator,Aquarium,D19,SEAL,18,19,26,15,R9C7 to R9C10,yes
+Word Puzzle Generator,Aquarium,E19,EEL,18,19,26,15,R4C6 to R4C8,yes
+Word Puzzle Generator,Aquarium,F19,WHALE,18,19,26,15,R8C2 to R8C6,yes
+Word Puzzle Generator,Aquarium,G19,RAY,18,19,26,15,R12C7 to R12C9,yes
+Word Puzzle Generator,Aquarium,H19,SQUID,18,19,26,15,R9C7 to R5C11,yes
+Word Puzzle Generator,Aquarium,I19,TURTLE,18,19,26,15,R4C5 to R9C5,yes
+Word Puzzle Generator,Aquarium,J19,CORAL,18,19,26,15,R14C5 to R10C9,yes
+Word Puzzle Generator,Aquarium,K19,KELP,18,19,26,15,R11C5 to R14C8,yes
+Word Puzzle Generator,Aquarium,L19,DOLPHIN,18,19,26,15,R10C3 to R4C9,yes
+Word Puzzle Generator,Aquarium,M19,OTTER,18,19,26,15,R12C3 to R12C7,yes
+Word Puzzle Generator,Aquarium,N19,SHRIMP,18,19,26,15,R3C7 to R3C12,yes
+Word Puzzle Generator,Aquarium,O19,SEAHORSE,18,19,26,15,R3C7 to R10C7,yes
+Word Puzzle Generator,Aquarium,P19,CLAM,18,19,26,15,R14C6 to R11C9,yes
+Word Puzzle Generator,Campsite,B20,TENT,19,20,26,15,R11C8 to R8C11,yes
+Word Puzzle Generator,Campsite,C20,LAMP,19,20,26,15,R11C4 to R8C7,yes
+Word Puzzle Generator,Campsite,D20,TRAIL,19,20,26,15,R6C8 to R10C8,yes
+Word Puzzle Generator,Campsite,E20,PACK,19,20,26,15,R2C10 to R5C10,yes
+Word Puzzle Generator,Campsite,F20,FIRE,19,20,26,15,R6C4 to R9C4,yes
+Word Puzzle Generator,Campsite,G20,LAKE,19,20,26,15,R3C8 to R6C11,yes
+Word Puzzle Generator,Campsite,H20,RIVER,19,20,26,15,R7C9 to R11C9,yes
+Word Puzzle Generator,Campsite,I20,HILL,19,20,26,15,R6C5 to R3C8,yes
+Word Puzzle Generator,Campsite,J20,ROCK,19,20,26,15,R7C12 to R7C15,yes
+Word Puzzle Generator,Campsite,K20,STICK,19,20,26,15,R7C7 to R3C11,yes
+Word Puzzle Generator,Campsite,L20,COMPASS,19,20,26,15,R7C1 to R13C7,yes
+Word Puzzle Generator,Campsite,M20,PADDLE,19,20,26,15,R10C4 to R10C9,yes
+Word Puzzle Generator,Campsite,N20,CANOE,19,20,26,15,R4C10 to R8C14,yes
+Word Puzzle Generator,Campsite,O20,TORCH,19,20,26,15,R4C1 to R8C1,yes
+Word Puzzle Generator,Campsite,P20,BOOTS,19,20,26,15,R5C13 to R9C13,yes
+Word Puzzle Generator,Home,B21,DOOR,20,21,26,15,R8C1 to R8C4,yes
+Word Puzzle Generator,Home,C21,ROOM,20,21,26,15,R3C12 to R6C15,yes
+Word Puzzle Generator,Home,D21,TABLE,20,21,26,15,R12C6 to R12C10,yes
+Word Puzzle Generator,Home,E21,BED,20,21,26,15,R8C6 to R8C8,yes
+Word Puzzle Generator,Home,F21,WINDOW,20,21,26,15,R1C14 to R6C14,yes
+Word Puzzle Generator,Home,G21,RUG,20,21,26,15,R5C2 to R7C4,yes
+Word Puzzle Generator,Home,H21,WALL,20,21,26,15,R14C7 to R11C10,yes
+Word Puzzle Generator,Home,I21,ROOF,20,21,26,15,R4C12 to R7C12,yes
+Word Puzzle Generator,Home,J21,LAMP,20,21,26,15,R11C10 to R11C13,yes
+Word Puzzle Generator,Home,K21,SOFA,20,21,26,15,R7C2 to R10C5,yes
+Word Puzzle Generator,Home,L21,STAIRS,20,21,26,15,R14C5 to R9C10,yes
+Word Puzzle Generator,Home,M21,PORCH,20,21,26,15,R7C3 to R11C3,yes
+Word Puzzle Generator,Home,N21,BOWL,20,21,26,15,R12C8 to R15C11,yes
+Word Puzzle Generator,Home,O21,CUP,20,21,26,15,R6C2 to R6C4,yes
+Word Puzzle Generator,Home,P21,SPOON,20,21,26,15,R7C10 to R3C14,yes
+Makerfern,Fruit stall,B2,APPLE,1,1,21,15,R1C11 to R5C15,yes
+Makerfern,Fruit stall,C2,PEAR,1,1,21,15,R1C15 to R4C15,yes
+Makerfern,Fruit stall,D2,PLUM,1,1,21,15,R15C5 to R12C8,yes
+Makerfern,Fruit stall,E2,MELON,1,1,21,15,R7C11 to R11C11,yes
+Makerfern,Fruit stall,F2,MANGO,1,1,21,15,R12C8 to R12C12,yes
+Makerfern,Fruit stall,G2,PEACH,1,1,21,15,R2C12 to R6C12,yes
+Makerfern,Fruit stall,H2,BERRY,1,1,21,15,R6C4 to R10C4,yes
+Makerfern,Fruit stall,I2,BANANA,1,1,21,15,R13C9 to R13C14,yes
+Makerfern,Fruit stall,J2,LIME,1,1,21,15,R7C1 to R7C4,yes
+Makerfern,Fruit stall,K2,LEMON,1,1,21,15,R7C10 to R11C14,yes
+Makerfern,Fruit stall,L2,ORANGE,1,1,21,15,R8C6 to R8C11,yes
+Makerfern,Fruit stall,M2,CHERRY,1,1,21,15,R9C2 to R4C7,yes
+Makerfern,Fruit stall,N2,GRAPE,1,1,21,15,R6C8 to R10C8,yes
+Makerfern,Fruit stall,O2,FIG,1,1,21,15,R4C8 to R6C8,yes
+Makerfern,Fruit stall,P2,APRICOT,1,1,21,15,R3C6 to R9C6,yes
+Makerfern,Bakery,B3,BREAD,2,2,22,15,R9C1 to R9C5,yes
+Makerfern,Bakery,C3,LOAF,2,2,22,15,R8C8 to R5C11,yes
+Makerfern,Bakery,D3,YEAST,2,2,22,15,R4C10 to R8C10,yes
+Makerfern,Bakery,E3,FLOUR,2,2,22,15,R12C8 to R12C12,yes
+Makerfern,Bakery,F3,ROLL,2,2,22,15,R5C2 to R8C2,yes
+Makerfern,Bakery,G3,MUFFIN,2,2,22,15,R9C8 to R14C8,yes
+Makerfern,Bakery,H3,DOUGH,2,2,22,15,R6C1 to R6C5,yes
+Makerfern,Bakery,I3,CAKE,2,2,22,15,R11C11 to R8C14,yes
+Makerfern,Bakery,J3,COOKIE,2,2,22,15,R5C9 to R10C9,yes
+Makerfern,Bakery,K3,PIE,2,2,22,15,R6C6 to R6C8,yes
+Makerfern,Bakery,L3,TART,2,2,22,15,R11C4 to R14C7,yes
+Makerfern,Bakery,M3,CRUST,2,2,22,15,R5C4 to R5C8,yes
+Makerfern,Bakery,N3,OVEN,2,2,22,15,R4C4 to R1C7,yes
+Makerfern,Bakery,O3,BUN,2,2,22,15,R9C1 to R11C1,yes
+Makerfern,Bakery,P3,BISCUIT,2,2,22,15,R14C4 to R8C10,yes
+Makerfern,Vegetable patch,B4,KALE,3,3,23,15,R10C8 to R13C8,yes
+Makerfern,Vegetable patch,C4,ONION,3,3,23,15,R1C7 to R5C11,yes
+Makerfern,Vegetable patch,D4,BEET,3,3,23,15,R3C2 to R6C2,yes
+Makerfern,Vegetable patch,E4,CARROT,3,3,23,15,R1C3 to R6C3,yes
+Makerfern,Vegetable patch,F4,BEAN,3,3,23,15,R2C14 to R5C11,no
+Makerfern,Vegetable patch,F4,BEAN,3,3,23,15,R14C5 to R14C8,yes
+Makerfern,Vegetable patch,G4,RADISH,3,3,23,15,R9C3 to R9C8,yes
+Makerfern,Vegetable patch,H4,CORN,3,3,23,15,R6C11 to R6C14,yes
+Makerfern,Vegetable patch,I4,PEAS,3,3,23,15,R14C10 to R14C13,yes
+Makerfern,Vegetable patch,J4,SQUASH,3,3,23,15,R6C4 to R11C4,yes
+Makerfern,Vegetable patch,K4,CELERY,3,3,23,15,R10C5 to R15C10,yes
+Makerfern,Vegetable patch,L4,TOMATO,3,3,23,15,R6C2 to R1C7,yes
+Makerfern,Vegetable patch,M4,PEPPER,3,3,23,15,R10C6 to R15C6,yes
+Makerfern,Vegetable patch,N4,POTATO,3,3,23,15,R1C12 to R6C12,yes
+Makerfern,Vegetable patch,O4,LEEK,3,3,23,15,R12C8 to R12C11,yes
+Makerfern,Vegetable patch,P4,CABBAGE,3,3,23,15,R1C2 to R7C8,yes
+Makerfern,Flower shop,B5,ROSE,4,4,24,15,R7C5 to R10C5,yes
+Makerfern,Flower shop,B5,ROSE,4,4,24,15,R10C12 to R10C15,no
+Makerfern,Flower shop,C5,TULIP,4,4,24,15,R11C6 to R15C6,yes
+Makerfern,Flower shop,D5,LILY,4,4,24,15,R2C12 to R5C12,yes
+Makerfern,Flower shop,E5,VIOLET,4,4,24,15,R1C1 to R1C6,yes
+Makerfern,Flower shop,F5,DAISY,4,4,24,15,R13C11 to R9C15,yes
+Makerfern,Flower shop,G5,POPPY,4,4,24,15,R7C6 to R3C10,yes
+Makerfern,Flower shop,H5,IRIS,4,4,24,15,R10C6 to R10C9,yes
+Makerfern,Flower shop,I5,PANSY,4,4,24,15,R4C9 to R8C13,yes
+Makerfern,Flower shop,J5,ORCHID,4,4,24,15,R11C9 to R11C14,yes
+Makerfern,Flower shop,K5,ASTER,4,4,24,15,R6C8 to R10C12,yes
+Makerfern,Flower shop,L5,PEONY,4,4,24,15,R9C10 to R9C14,yes
+Makerfern,Flower shop,M5,FERN,4,4,24,15,R13C8 to R10C11,yes
+Makerfern,Flower shop,N5,STEM,4,4,24,15,R12C11 to R15C14,yes
+Makerfern,Flower shop,O5,LEAF,4,4,24,15,R4C12 to R7C15,yes
+Makerfern,Flower shop,P5,PETAL,4,4,24,15,R2C8 to R2C12,yes
+Makerfern,Beach,B6,SHELL,5,5,25,15,R10C1 to R14C5,yes
+Makerfern,Beach,C6,SHORE,5,5,25,15,R12C4 to R8C8,yes
+Makerfern,Beach,D6,SAND,5,5,25,15,R5C12 to R5C15,yes
+Makerfern,Beach,E6,WAVE,5,5,25,15,R11C9 to R8C12,yes
+Makerfern,Beach,F6,TIDE,5,5,25,15,R15C9 to R12C12,yes
+Makerfern,Beach,G6,TOWEL,5,5,25,15,R7C13 to R11C13,yes
+Makerfern,Beach,H6,DUNE,5,5,25,15,R9C9 to R6C12,yes
+Makerfern,Beach,I6,COAST,5,5,25,15,R3C13 to R7C13,yes
+Makerfern,Beach,J6,CRAB,5,5,25,15,R12C2 to R9C5,yes
+Makerfern,Beach,K6,REEF,5,5,25,15,R4C1 to R1C4,yes
+Makerfern,Beach,L6,SURF,5,5,25,15,R12C4 to R12C7,yes
+Makerfern,Beach,M6,FOAM,5,5,25,15,R14C6 to R14C9,yes
+Makerfern,Beach,N6,SUN,5,5,25,15,R4C8 to R2C10,yes
+Makerfern,Beach,N6,SUN,5,5,25,15,R3C10 to R3C8,no
+Makerfern,Beach,O6,SHADE,5,5,25,15,R12C1 to R8C5,yes
+Makerfern,Beach,P6,BUCKET,5,5,25,15,R2C8 to R7C13,yes
+Makerfern,Harbor,B7,BOAT,6,6,26,15,R10C10 to R7C13,yes
+Makerfern,Harbor,C7,SHIP,6,6,26,15,R10C2 to R10C5,yes
+Makerfern,Harbor,D7,FERRY,6,6,26,15,R9C8 to R13C12,yes
+Makerfern,Harbor,E7,MAST,6,6,26,15,R4C13 to R7C13,yes
+Makerfern,Harbor,F7,SAIL,6,6,26,15,R8C11 to R8C14,yes
+Makerfern,Harbor,G7,ROPE,6,6,26,15,R12C11 to R15C11,yes
+Makerfern,Harbor,H7,ANCHOR,6,6,26,15,R2C2 to R2C7,yes
+Makerfern,Harbor,I7,PIER,6,6,26,15,R7C1 to R10C1,yes
+Makerfern,Harbor,J7,PORT,6,6,26,15,R10C5 to R10C8,yes
+Makerfern,Harbor,K7,DECK,6,6,26,15,R11C2 to R11C5,yes
+Makerfern,Harbor,L7,BUOY,6,6,26,15,R8C4 to R11C7,yes
+Makerfern,Harbor,M7,CARGO,6,6,26,15,R11C8 to R11C12,yes
+Makerfern,Harbor,N7,DOCK,6,6,26,15,R7C4 to R4C7,yes
+Makerfern,Harbor,O7,FLAG,6,6,26,15,R6C9 to R3C12,yes
+Makerfern,Harbor,P7,CAPTAIN,6,6,26,15,R4C12 to R10C12,yes
+Makerfern,Forest,B8,MAPLE,7,7,27,15,R7C4 to R3C8,yes
+Makerfern,Forest,C8,OAK,7,7,27,15,R12C15 to R14C15,yes
+Makerfern,Forest,D8,PINE,7,7,27,15,R3C4 to R6C4,yes
+Makerfern,Forest,E8,BIRCH,7,7,27,15,R3C3 to R7C7,yes
+Makerfern,Forest,F8,FIR,7,7,27,15,R11C7 to R9C7,no
+Makerfern,Forest,F8,FIR,7,7,27,15,R11C4 to R13C4,yes
+Makerfern,Forest,F8,FIR,7,7,27,15,R11C7 to R13C7,no
+Makerfern,Forest,G8,CEDAR,7,7,27,15,R14C9 to R14C13,yes
+Makerfern,Forest,H8,BARK,7,7,27,15,R15C11 to R12C14,yes
+Makerfern,Forest,I8,TWIG,7,7,27,15,R14C2 to R11C5,yes
+Makerfern,Forest,J8,BRANCH,7,7,27,15,R4C5 to R9C5,yes
+Makerfern,Forest,K8,ACORN,7,7,27,15,R1C3 to R5C7,yes
+Makerfern,Forest,L8,CONE,7,7,27,15,R5C12 to R8C12,yes
+Makerfern,Forest,M8,ROOT,7,7,27,15,R11C1 to R14C1,yes
+Makerfern,Forest,N8,MOSS,7,7,27,15,R7C4 to R10C4,yes
+Makerfern,Forest,O8,SHADE,7,7,27,15,R7C6 to R7C10,yes
+Makerfern,Forest,P8,PATH,7,7,27,15,R10C11 to R13C14,yes
+Makerfern,Farm,B9,COW,8,8,28,15,R6C2 to R8C2,yes
+Makerfern,Farm,C9,SHEEP,8,8,28,15,R11C6 to R15C6,yes
+Makerfern,Farm,D9,GOAT,8,8,28,15,R2C2 to R5C5,yes
+Makerfern,Farm,E9,HORSE,8,8,28,15,R7C5 to R11C5,yes
+Makerfern,Farm,F9,HEN,8,8,28,15,R7C5 to R7C7,yes
+Makerfern,Farm,G9,CHICK,8,8,28,15,R3C10 to R7C10,yes
+Makerfern,Farm,H9,DUCK,8,8,28,15,R12C11 to R12C14,yes
+Makerfern,Farm,I9,RABBIT,8,8,28,15,R9C6 to R4C11,yes
+Makerfern,Farm,J9,BARN,8,8,28,15,R5C6 to R5C9,yes
+Makerfern,Farm,K9,FIELD,8,8,28,15,R1C5 to R1C9,yes
+Makerfern,Farm,L9,HAY,8,8,28,15,R5C12 to R7C14,yes
+Makerfern,Farm,M9,WHEAT,8,8,28,15,R13C9 to R13C13,yes
+Makerfern,Farm,N9,FENCE,8,8,28,15,R3C7 to R7C11,yes
+Makerfern,Farm,O9,LAMB,8,8,28,15,R6C6 to R6C9,yes
+Makerfern,Farm,P9,TRACTOR,8,8,28,15,R9C13 to R15C13,yes
+Makerfern,Bird hide,B10,OWL,9,9,29,15,R12C1 to R12C3,yes
+Makerfern,Bird hide,C10,ROBIN,9,9,29,15,R10C10 to R10C14,yes
+Makerfern,Bird hide,D10,EAGLE,9,9,29,15,R10C4 to R10C8,yes
+Makerfern,Bird hide,E10,FINCH,9,9,29,15,R11C4 to R11C8,yes
+Makerfern,Bird hide,F10,WREN,9,9,29,15,R8C7 to R5C10,yes
+Makerfern,Bird hide,G10,JAY,9,9,29,15,R8C5 to R6C7,yes
+Makerfern,Bird hide,H10,STORK,9,9,29,15,R11C9 to R11C13,yes
+Makerfern,Bird hide,I10,GOOSE,9,9,29,15,R2C5 to R6C9,yes
+Makerfern,Bird hide,J10,HERON,9,9,29,15,R1C5 to R5C9,yes
+Makerfern,Bird hide,K10,CROW,9,9,29,15,R7C9 to R4C12,yes
+Makerfern,Bird hide,L10,SWAN,9,9,29,15,R3C11 to R6C14,yes
+Makerfern,Bird hide,M10,HAWK,9,9,29,15,R12C7 to R15C10,yes
+Makerfern,Bird hide,N10,PARROT,9,9,29,15,R7C7 to R12C12,yes
+Makerfern,Bird hide,O10,CRANE,9,9,29,15,R3C13 to R7C13,yes
+Makerfern,Bird hide,P10,PIGEON,9,9,29,15,R2C3 to R2C8,yes
+Makerfern,Sky,B11,CLOUD,10,10,30,15,R9C9 to R13C9,yes
+Makerfern,Sky,C11,RAIN,10,10,30,15,R6C4 to R9C7,no
+Makerfern,Sky,C11,RAIN,10,10,30,15,R8C4 to R8C7,yes
+Makerfern,Sky,D11,SNOW,10,10,30,15,R5C7 to R5C10,yes
+Makerfern,Sky,E11,HAIL,10,10,30,15,R5C5 to R2C8,yes
+Makerfern,Sky,F11,STORM,10,10,30,15,R3C9 to R7C13,yes
+Makerfern,Sky,G11,THUNDER,10,10,30,15,R12C4 to R6C10,yes
+Makerfern,Sky,H11,LIGHTNING,10,10,30,15,R7C2 to R15C2,yes
+Makerfern,Sky,I11,WIND,10,10,30,15,R1C1 to R4C1,yes
+Makerfern,Sky,J11,MIST,10,10,30,15,R1C10 to R4C10,yes
+Makerfern,Sky,K11,RAINBOW,10,10,30,15,R6C4 to R12C10,yes
+Makerfern,Sky,L11,BREEZE,10,10,30,15,R7C6 to R7C11,yes
+Makerfern,Sky,M11,SLEET,10,10,30,15,R5C7 to R9C11,yes
+Makerfern,Sky,N11,FROST,10,10,30,15,R13C7 to R9C11,yes
+Makerfern,Sky,O11,FOG,10,10,30,15,R4C11 to R6C11,yes
+Makerfern,Sky,P11,SUN,10,10,30,15,R12C13 to R14C13,yes
+Makerfern,Night,B12,MOON,11,11,31,15,R10C10 to R13C13,yes
+Makerfern,Night,C12,STAR,11,11,31,15,R11C4 to R14C4,yes
+Makerfern,Night,D12,COMET,11,11,31,15,R12C10 to R8C14,yes
+Makerfern,Night,E12,PLANET,11,11,31,15,R1C2 to R1C7,yes
+Makerfern,Night,F12,SKY,11,11,31,15,R2C3 to R2C5,yes
+Makerfern,Night,G12,SPACE,11,11,31,15,R9C11 to R5C15,yes
+Makerfern,Night,H12,ORBIT,11,11,31,15,R11C7 to R15C7,yes
+Makerfern,Night,I12,GALAXY,11,11,31,15,R8C3 to R13C3,yes
+Makerfern,Night,J12,DUST,11,11,31,15,R2C10 to R2C13,yes
+Makerfern,Night,K12,METEOR,11,11,31,15,R2C2 to R7C2,yes
+Makerfern,Night,L12,ROCKET,11,11,31,15,R7C2 to R2C7,yes
+Makerfern,Night,M12,TELESCOPE,11,11,31,15,R7C5 to R15C13,yes
+Makerfern,Night,N12,EARTH,11,11,31,15,R8C15 to R12C15,yes
+Makerfern,Night,O12,MARS,11,11,31,15,R11C8 to R8C11,yes
+Makerfern,Night,P12,VENUS,11,11,31,15,R8C7 to R8C11,yes
+Makerfern,Library,B13,BOOK,12,12,32,15,R15C6 to R12C9,yes
+Makerfern,Library,C13,PAGE,12,12,32,15,R6C7 to R6C10,yes
+Makerfern,Library,D13,COVER,12,12,32,15,R13C7 to R13C11,yes
+Makerfern,Library,E13,STORY,12,12,32,15,R8C2 to R12C6,yes
+Makerfern,Library,F13,SHELF,12,12,32,15,R5C1 to R5C5,yes
+Makerfern,Library,G13,READER,12,12,32,15,R8C11 to R13C11,yes
+Makerfern,Library,H13,AUTHOR,12,12,32,15,R4C12 to R9C12,yes
+Makerfern,Library,I13,TITLE,12,12,32,15,R9C10 to R13C10,yes
+Makerfern,Library,J13,POEM,12,12,32,15,R12C7 to R15C10,yes
+Makerfern,Library,K13,PAPER,12,12,32,15,R11C3 to R15C7,yes
+Makerfern,Library,L13,NOVEL,12,12,32,15,R11C7 to R15C11,yes
+Makerfern,Library,M13,ATLAS,12,12,32,15,R3C2 to R7C6,yes
+Makerfern,Library,N13,CHAPTER,12,12,32,15,R9C6 to R9C12,yes
+Makerfern,Library,O13,INDEX,12,12,32,15,R2C11 to R6C15,yes
+Makerfern,Library,P13,MAP,12,12,32,15,R5C7 to R7C9,no
+Makerfern,Library,P13,MAP,12,12,32,15,R10C7 to R8C9,yes
+Makerfern,School,B14,DESK,13,13,33,15,R9C12 to R6C15,yes
+Makerfern,School,C14,CHAIR,13,13,33,15,R3C1 to R7C1,yes
+Makerfern,School,D14,CHALK,13,13,33,15,R14C4 to R14C8,yes
+Makerfern,School,E14,GLUE,13,13,33,15,R1C3 to R4C3,yes
+Makerfern,School,F14,PENCIL,13,13,33,15,R10C14 to R15C14,yes
+Makerfern,School,G14,ERASER,13,13,33,15,R1C4 to R6C9,yes
+Makerfern,School,H14,RULER,13,13,33,15,R7C1 to R3C5,yes
+Makerfern,School,I14,CLASS,13,13,33,15,R1C2 to R5C6,yes
+Makerfern,School,J14,TEACHER,13,13,33,15,R4C8 to R10C8,yes
+Makerfern,School,K14,LESSON,13,13,33,15,R7C3 to R12C3,yes
+Makerfern,School,L14,LUNCH,13,13,33,15,R12C6 to R12C10,yes
+Makerfern,School,M14,BAG,13,13,33,15,R13C5 to R15C7,yes
+Makerfern,School,N14,BELL,13,13,33,15,R1C15 to R4C15,yes
+Makerfern,School,O14,BOARD,13,13,33,15,R6C6 to R6C10,yes
+Makerfern,School,P14,CLOCK,13,13,33,15,R4C2 to R8C6,yes
+Makerfern,Music,B15,DRUM,14,14,34,15,R5C3 to R2C6,yes
+Makerfern,Music,C15,PIANO,14,14,34,15,R5C4 to R1C8,yes
+Makerfern,Music,D15,FLUTE,14,14,34,15,R1C10 to R5C14,yes
+Makerfern,Music,E15,HORN,14,14,34,15,R11C9 to R8C12,yes
+Makerfern,Music,F15,VIOLIN,14,14,34,15,R8C10 to R13C10,yes
+Makerfern,Music,G15,GUITAR,14,14,34,15,R2C5 to R7C5,yes
+Makerfern,Music,H15,HARP,14,14,34,15,R10C12 to R13C15,yes
+Makerfern,Music,I15,CELLO,14,14,34,15,R2C9 to R2C13,yes
+Makerfern,Music,J15,TUNE,14,14,34,15,R7C11 to R7C14,yes
+Makerfern,Music,K15,SONG,14,14,34,15,R12C8 to R15C11,yes
+Makerfern,Music,L15,BEAT,14,14,34,15,R1C9 to R4C12,yes
+Makerfern,Music,M15,NOTE,14,14,34,15,R4C7 to R7C7,yes
+Makerfern,Music,N15,BAND,14,14,34,15,R14C2 to R14C5,yes
+Makerfern,Music,O15,KEY,14,14,34,15,R5C2 to R7C4,yes
+Makerfern,Music,P15,MELODY,14,14,34,15,R7C6 to R12C6,yes
+Makerfern,Workshop,B16,SAW,15,15,35,15,R10C2 to R10C4,yes
+Makerfern,Workshop,C16,NAIL,15,15,35,15,R3C8 to R3C11,yes
+Makerfern,Workshop,D16,DRILL,15,15,35,15,R6C4 to R10C8,yes
+Makerfern,Workshop,E16,HAMMER,15,15,35,15,R2C8 to R7C13,yes
+Makerfern,Workshop,F16,SCREW,15,15,35,15,R5C13 to R9C13,yes
+Makerfern,Workshop,G16,WRENCH,15,15,35,15,R6C3 to R1C8,yes
+Makerfern,Workshop,H16,TOOL,15,15,35,15,R12C14 to R15C14,yes
+Makerfern,Workshop,I16,WOOD,15,15,35,15,R6C3 to R9C3,yes
+Makerfern,Workshop,J16,BENCH,15,15,35,15,R2C4 to R2C8,yes
+Makerfern,Workshop,K16,PAINT,15,15,35,15,R3C3 to R3C7,yes
+Makerfern,Workshop,L16,BRUSH,15,15,35,15,R5C3 to R5C7,yes
+Makerfern,Workshop,M16,GLUE,15,15,35,15,R3C12 to R6C12,yes
+Makerfern,Workshop,N16,BOLT,15,15,35,15,R8C8 to R11C8,yes
+Makerfern,Workshop,O16,PEG,15,15,35,15,R10C13 to R8C15,yes
+Makerfern,Workshop,P16,PLANK,15,15,35,15,R10C7 to R10C11,yes
+Makerfern,Train station,B17,RAIL,16,16,36,15,R13C1 to R13C4,yes
+Makerfern,Train station,C17,TICKET,16,16,36,15,R4C6 to R9C11,yes
+Makerfern,Train station,D17,WHEEL,16,16,36,15,R7C13 to R11C13,yes
+Makerfern,Train station,E17,TRACK,16,16,36,15,R11C2 to R15C2,yes
+Makerfern,Train station,F17,TRAIN,16,16,36,15,R2C5 to R2C9,yes
+Makerfern,Train station,G17,BRAKE,16,16,36,15,R15C8 to R15C12,yes
+Makerfern,Train station,H17,COACH,16,16,36,15,R6C5 to R6C9,yes
+Makerfern,Train station,I17,SEAT,16,16,36,15,R9C7 to R12C7,yes
+Makerfern,Train station,J17,SIGNAL,16,16,36,15,R5C6 to R5C11,yes
+Makerfern,Train station,K17,TUNNEL,16,16,36,15,R3C7 to R8C12,yes
+Makerfern,Train station,L17,BRIDGE,16,16,36,15,R15C8 to R10C13,yes
+Makerfern,Train station,M17,ENGINE,16,16,36,15,R10C7 to R15C12,yes
+Makerfern,Train station,N17,STOP,16,16,36,15,R7C2 to R10C2,yes
+Makerfern,Train station,O17,PLATFORM,16,16,36,15,R14C3 to R14C10,yes
+Makerfern,Train station,P17,BELL,16,16,36,15,R8C3 to R11C6,yes
+Makerfern,Playground,B18,SWING,17,17,37,15,R9C7 to R5C11,yes
+Makerfern,Playground,C18,SLIDE,17,17,37,15,R6C9 to R10C13,yes
+Makerfern,Playground,D18,HOOP,17,17,37,15,R5C1 to R8C1,yes
+Makerfern,Playground,E18,BALL,17,17,37,15,R10C3 to R10C6,yes
+Makerfern,Playground,F18,PARK,17,17,37,15,R14C12 to R11C15,yes
+Makerfern,Playground,G18,JUMP,17,17,37,15,R4C11 to R7C14,yes
+Makerfern,Playground,H18,PLAY,17,17,37,15,R10C7 to R10C10,yes
+Makerfern,Playground,I18,RACE,17,17,37,15,R6C7 to R3C10,yes
+Makerfern,Playground,J18,CLIMB,17,17,37,15,R4C4 to R4C8,yes
+Makerfern,Playground,K18,RUN,17,17,37,15,R6C11 to R4C13,yes
+Makerfern,Playground,L18,HOP,17,17,37,15,R12C5 to R10C7,yes
+Makerfern,Playground,M18,SKIP,17,17,37,15,R15C10 to R15C13,yes
+Makerfern,Playground,N18,CATCH,17,17,37,15,R1C1 to R5C5,yes
+Makerfern,Playground,O18,GAME,17,17,37,15,R10C1 to R13C1,yes
+Makerfern,Playground,P18,TEAM,17,17,37,15,R3C3 to R3C6,yes
+Makerfern,Aquarium,B19,FISH,18,18,38,15,R10C11 to R10C14,yes
+Makerfern,Aquarium,C19,SHARK,18,18,38,15,R1C15 to R5C15,yes
+Makerfern,Aquarium,D19,SEAL,18,18,38,15,R8C5 to R5C8,yes
+Makerfern,Aquarium,E19,EEL,18,18,38,15,R1C8 to R3C10,yes
+Makerfern,Aquarium,E19,EEL,18,18,38,15,R6C13 to R8C15,no
+Makerfern,Aquarium,F19,WHALE,18,18,38,15,R6C10 to R10C10,yes
+Makerfern,Aquarium,G19,RAY,18,18,38,15,R12C6 to R12C8,yes
+Makerfern,Aquarium,H19,SQUID,18,18,38,15,R13C9 to R9C13,yes
+Makerfern,Aquarium,I19,TURTLE,18,18,38,15,R2C6 to R7C6,yes
+Makerfern,Aquarium,J19,CORAL,18,18,38,15,R5C9 to R1C13,yes
+Makerfern,Aquarium,K19,KELP,18,18,38,15,R15C9 to R15C12,yes
+Makerfern,Aquarium,L19,DOLPHIN,18,18,38,15,R8C4 to R2C10,yes
+Makerfern,Aquarium,M19,OTTER,18,18,38,15,R8C2 to R12C6,yes
+Makerfern,Aquarium,N19,SHRIMP,18,18,38,15,R14C5 to R14C10,yes
+Makerfern,Aquarium,O19,SEAHORSE,18,18,38,15,R10C7 to R3C14,yes
+Makerfern,Aquarium,P19,CLAM,18,18,38,15,R2C1 to R2C4,yes
+Makerfern,Campsite,B20,TENT,19,19,39,15,R4C5 to R1C8,yes
+Makerfern,Campsite,C20,LAMP,19,19,39,15,R11C11 to R11C14,yes
+Makerfern,Campsite,D20,TRAIL,19,19,39,15,R12C8 to R8C12,yes
+Makerfern,Campsite,E20,PACK,19,19,39,15,R1C4 to R4C4,no
+Makerfern,Campsite,E20,PACK,19,19,39,15,R10C7 to R13C7,yes
+Makerfern,Campsite,F20,FIRE,19,19,39,15,R4C11 to R4C14,yes
+Makerfern,Campsite,G20,LAKE,19,19,39,15,R3C12 to R3C15,yes
+Makerfern,Campsite,H20,RIVER,19,19,39,15,R6C2 to R10C6,yes
+Makerfern,Campsite,I20,HILL,19,19,39,15,R9C6 to R9C9,yes
+Makerfern,Campsite,J20,ROCK,19,19,39,15,R13C1 to R13C4,yes
+Makerfern,Campsite,K20,STICK,19,19,39,15,R15C4 to R11C8,yes
+Makerfern,Campsite,L20,COMPASS,19,19,39,15,R6C10 to R12C10,yes
+Makerfern,Campsite,M20,PADDLE,19,19,39,15,R5C9 to R10C9,yes
+Makerfern,Campsite,N20,CANOE,19,19,39,15,R6C10 to R6C14,yes
+Makerfern,Campsite,O20,TORCH,19,19,39,15,R10C3 to R14C3,yes
+Makerfern,Campsite,P20,BOOTS,19,19,39,15,R8C11 to R4C15,yes
+Makerfern,Home,B21,DOOR,20,20,40,15,R7C12 to R10C15,yes
+Makerfern,Home,C21,ROOM,20,20,40,15,R9C4 to R9C7,yes
+Makerfern,Home,D21,TABLE,20,20,40,15,R11C14 to R15C14,yes
+Makerfern,Home,E21,BED,20,20,40,15,R15C2 to R15C4,yes
+Makerfern,Home,F21,WINDOW,20,20,40,15,R13C10 to R8C15,yes
+Makerfern,Home,G21,RUG,20,20,40,15,R8C6 to R8C8,yes
+Makerfern,Home,H21,WALL,20,20,40,15,R5C10 to R2C13,yes
+Makerfern,Home,I21,ROOF,20,20,40,15,R8C5 to R11C5,yes
+Makerfern,Home,J21,LAMP,20,20,40,15,R3C12 to R3C15,yes
+Makerfern,Home,K21,SOFA,20,20,40,15,R4C9 to R1C12,yes
+Makerfern,Home,L21,STAIRS,20,20,40,15,R4C9 to R4C14,yes
+Makerfern,Home,M21,PORCH,20,20,40,15,R1C7 to R1C11,yes
+Makerfern,Home,N21,BOWL,20,20,40,15,R9C12 to R6C15,yes
+Makerfern,Home,O21,CUP,20,20,40,15,R7C13 to R5C15,yes
+Makerfern,Home,P21,SPOON,20,20,40,15,R6C2 to R10C6,yes
