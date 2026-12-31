@@ -9,7 +9,7 @@ from pathlib import Path
 
 from check import FOUR, EIGHT, HERE, describe, inspect, parse_list, paths
 
-NEW_SHA256 = "ec47af991ed96d47823f2709195dbb3b90077251a3a0f16aece8f0a6b6bd39f6"
+NEW_SHA256 = "6dabfbbb2bd8cec7f316ea2034a550bafaa9614b06c1badb5d9d8b256cb3a50c"
 PDF_SHA256 = "64c0603cc60833068d250eaeb0dbefae06f13ecedf3e0fafac351a09d638b294"
 
 
