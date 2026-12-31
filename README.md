@@ -75,6 +75,8 @@ The script verifies the file version, compares each printed word bank to its sou
 
 ## Three exports from the same lists
 
+[Read the illustrated comparison on Medium](https://medium.com/@shinhyeok22/we-tested-3-word-search-makers-with-the-same-300-entries-all-three-hid-rain-twice-53dd65e1e3a0) to see where the short answer ends inside the longer one and why an eight-direction search can overcount.
+
 We make Pyoji. We tested one export from each tool on December 31, 2026. The same 20 themes each had 15 entries, with 295 distinct spellings across the book. Each tool got the input format it expects. All three kept the groups together and showed at least one answer mark for every entry.
 
 | Tool | Input | Grid | Pages | Puzzle 10 → key | Separate RAIN marks |
